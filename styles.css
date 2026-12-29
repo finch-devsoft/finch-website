@@ -1131,3 +1131,8 @@ code, pre, kbd { font-family: 'SF Mono', 'JetBrains Mono', 'Fira Code', ui-monos
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* Download groups */
+.download-group { margin-bottom: 22px; padding-bottom: 18px; border-bottom: 1px solid var(--line); }
+.download-group:last-of-type { border-bottom: none; padding-bottom: 0; }
+.download-group .code-block { margin-bottom: 10px; }
