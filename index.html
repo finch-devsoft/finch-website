@@ -312,24 +312,26 @@
 
             <div class="download-group">
               <h3 class="download-subhead">macOS</h3>
-              <p class="download-note">Install with one command (Apple Silicon &amp; Intel):</p>
+              <p class="download-note"><strong>Your macOS version must be macOS 12 Monterey (12.0) or newer.</strong> Supports Apple Silicon &amp; Intel.</p>
               <div class="code-block">
                 <div class="code-block-bar"><span class="code-block-dot"></span><span class="code-block-dot"></span><span class="code-block-dot"></span><span class="code-block-label">Terminal</span>
                   <button class="copy-btn" data-copy="curl -fsSL https://raw.githubusercontent.com/finch-devsoft/finch-code/main/mac-dl/install.sh | bash" aria-label="Copy macOS install command"><span>Copy</span></button>
                 </div>
                 <pre class="code-block-pre"><code><span class="prompt">$</span> curl -fsSL https://raw.githubusercontent.com/finch-devsoft/finch-code/main/mac-dl/install.sh | bash</code></pre>
               </div>
+              <p class="download-fine">Minimum: macOS 12.0+. Recommended: macOS 13+. 4 GB RAM minimum (8 GB+ recommended).</p>
             </div>
 
             <div class="download-group">
               <h3 class="download-subhead">Windows (PowerShell)</h3>
-              <p class="download-note">Install with one command (x64 &amp; ARM64):</p>
+              <p class="download-note"><strong>Requires Windows 10 (64-bit, version 1809/build 17763) or newer, or Windows 11.</strong> Supports x64 &amp; ARM64.</p>
               <div class="code-block">
                 <div class="code-block-bar"><span class="code-block-dot"></span><span class="code-block-dot"></span><span class="code-block-dot"></span><span class="code-block-label">PowerShell</span>
                   <button class="copy-btn" data-copy="irm https://raw.githubusercontent.com/finch-devsoft/finch-code/main/windows-dl/install.ps1 | iex" aria-label="Copy Windows install command"><span>Copy</span></button>
                 </div>
                 <pre class="code-block-pre"><code><span class="prompt">&gt;</span> irm https://raw.githubusercontent.com/finch-devsoft/finch-code/main/windows-dl/install.ps1 | iex</code></pre>
               </div>
+              <p class="download-fine">Not supported: Windows 7/8/8.1, older Windows 10 builds, or 32-bit Windows. 4 GB RAM minimum (8 GB+ recommended).</p>
             </div>
 
             <div class="download-group">
@@ -341,7 +343,8 @@
                 </div>
                 <pre class="code-block-pre"><code><span class="prompt">$</span> curl -fsSL https://raw.githubusercontent.com/finch-devsoft/finch-code/main/linux-dl/install.sh | bash</code></pre>
               </div>
-              <p class="download-fine"><strong>Red Hat-based distros are not supported</strong> (RHEL, Fedora, CentOS, Rocky, AlmaLinux).</p>
+              <p class="download-fine"><strong>Supported:</strong> Ubuntu/Debian-based distros (Ubuntu 20.04+, Debian 10+, Mint, Pop!_OS, etc.) on x64/ARM64 with glibc 2.28+.</p>
+              <p class="download-fine"><strong>Not supported:</strong> Red Hat-based distros (RHEL, Fedora, CentOS, Rocky, AlmaLinux, Oracle Linux, Amazon Linux).</p>
             </div>
 
             <div class="download-group">
@@ -353,7 +356,7 @@
                 </div>
                 <pre class="code-block-pre"><code><span class="prompt">$</span> curl -fsSL https://raw.githubusercontent.com/finch-devsoft/finch-code/main/rpi/install.sh | bash</code></pre>
               </div>
-              <p class="download-fine">Uses Pi-friendly lightweight launch flags by default. Recommended for Ubuntu 64-bit or Raspberry Pi OS 64-bit on Raspberry Pi 4/5.</p>
+              <p class="download-fine">Requires Raspberry Pi 4/5, 64-bit OS (aarch64), Ubuntu 22.04+ or Raspberry Pi OS/Debian 11+ (64-bit), glibc 2.28+, 4 GB RAM recommended. 32-bit OS not supported. Red Hat-based distros not supported.</p>
             </div>
 
             <div class="download-alt">
