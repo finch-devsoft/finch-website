@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Finch Code — The AI-native IDE, free forever</title>
+  <meta name="description" content="Finch Code is a fast, AI-native integrated development environment by Finch Developer Software. Intelligent code completion, refactoring, debugging, and multi-language support. Free forever.">
+  <meta name="theme-color" content="#0b0f14">
+  <meta property="og:title" content="Finch Code — The AI-native IDE">
+  <meta property="og:description" content="A fast, AI-native IDE built for modern software engineering. Free forever for personal and commercial use.">
+  <meta property="og:image" content="https://finchcode.surge.sh/assets/og-image.png">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://finchcode.surge.sh/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <!-- NAV -->
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="brand" href="#top" aria-label="Finch Code home">
+        <img src="/assets/logo-mark-square.png" alt="Finch Code" class="brand-mark" width="38" height="38">
+        <span class="brand-name">Finch <span class="brand-accent">Code</span></span>
+      </a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#features">Features</a>
+        <a href="#languages">Languages</a>
+        <a href="#platforms">Platforms</a>
+        <a href="#download" class="nav-cta">Download</a>
+        <a href="https://github.com/finch-devsoft/finch-code" class="nav-github" target="_blank" rel="noopener" aria-label="GitHub">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.17 6.839 9.49.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.604-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0112 6.836c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.167 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg>
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-glow hero-glow-a"></div>
+      <div class="hero-glow hero-glow-b"></div>
+      <div class="container hero-inner">
+        <p class="eyebrow hero-eyebrow">
+          <span class="eyebrow-dot"></span>
+          By Finch Developer Software
+        </p>
+        <h1 class="hero-title">
+          Code at the speed<br><span class="text-gradient">of thought.</span>
+        </h1>
+        <p class="hero-lead">
+          Finch Code is a fast, AI-native integrated development environment built for modern software engineering.
+          Intelligent assistance, deep language support, and native performance &mdash; <strong>free forever</strong>.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#download">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download for Linux
+          </a>
+          <a class="btn btn-secondary" href="https://github.com/finch-devsoft/finch-code" target="_blank" rel="noopener">
+            View on GitHub
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10"/></svg>
+          </a>
+        </div>
+        <div class="hero-meta">
+          <span class="meta-pill"><span class="meta-dot"></span>Free forever</span>
+          <span class="meta-pill">macOS &middot; Windows &middot; Linux</span>
+          <span class="meta-pill">x64 &amp; ARM64</span>
+        </div>
+      </div>
+
+      <!-- IDE PREVIEW -->
+      <div class="container hero-preview-wrap">
+        <div class="ide-window">
+          <div class="ide-titlebar">
+            <div class="ide-dots"><span></span><span></span><span></span></div>
+            <div class="ide-titlebar-center">
+              <span class="ide-tab active">app.ts</span>
+              <span class="ide-tab">finch.config.ts</span>
+              <span class="ide-tab dim">README.md</span>
+            </div>
+            <div class="ide-titlebar-right">Finch Code</div>
+          </div>
+          <div class="ide-body">
+            <aside class="ide-sidebar">
+              <div class="ide-sidebar-icon active" title="Explorer">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 7v10a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2h-6l-2-2H5a2 2 0 00-2 2z"/></svg>
+              </div>
+              <div class="ide-sidebar-icon" title="Search">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+              </div>
+              <div class="ide-sidebar-icon" title="Source Control">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="6" cy="6" r="2"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/><path d="M6 8v8a2 2 0 002 2h8"/></svg>
+              </div>
+              <div class="ide-sidebar-icon ai-icon" title="Finch AI">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2l1.8 4.8L18.5 8.5l-4.2 3.2L15.5 17 12 13.8 8.5 17l1.2-5.3L5.5 8.5l4.7-1.7L12 2z"/></svg>
+              </div>
+              <div class="ide-sidebar-spacer"></div>
+              <div class="ide-sidebar-icon" title="Settings">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="3"/><path d="M19 12a7 7 0 00-.1-1l2.1-1.6-1.5-2.6-2.4 1a7 7 0 00-1.7-1l-.4-2.6h-3l-.4 2.6a7 7 0 00-1.7 1l-2.4-1-1.5 2.6L5.1 11a7 7 0 000 2l-2.1 1.6 1.5 2.6 2.4-1a7 7 0 001.7 1l.4 2.6h3l.4-2.6a7 7 0 001.7-1l2.4 1 1.5-2.6L18.9 13a7 7 0 00.1-1z"/></svg>
+              </div>
+            </aside>
+            <div class="ide-explorer">
+              <div class="ide-explorer-title">EXPLORER</div>
+              <div class="ide-tree">
+                <div class="ide-tree-item folder open"><span class="caret">&#9662;</span> finch-app</div>
+                <div class="ide-tree-item file indent"><span class="file-dot ts"></span> app.ts</div>
+                <div class="ide-tree-item file indent muted"><span class="file-dot ts"></span> finch.config.ts</div>
+                <div class="ide-tree-item file indent muted"><span class="file-dot json"></span> package.json</div>
+                <div class="ide-tree-item file indent muted"><span class="file-dot md"></span> README.md</div>
+              </div>
+            </div>
+            <div class="ide-editor">
+              <div class="ide-code">
+                <div class="code-line"><span class="ln">1</span><span class="tok-kw">import</span> <span class="tok-p">{ createApp }</span> <span class="tok-kw">from</span> <span class="tok-str">'finch'</span><span class="tok-p">;</span></div>
+                <div class="code-line"><span class="ln">2</span></div>
+                <div class="code-line"><span class="ln">3</span><span class="tok-kw">const</span> <span class="tok-fn">app</span> <span class="tok-p">=</span> <span class="tok-fn">createApp</span><span class="tok-p">({</span></div>
+                <div class="code-line"><span class="ln">4</span>  <span class="tok-prop">name</span><span class="tok-p">:</span> <span class="tok-str">'my-project'</span><span class="tok-p">,</span></div>
+                <div class="code-line"><span class="ln">5</span>  <span class="tok-prop">ai</span><span class="tok-p">:</span> <span class="tok-p">{</span> <span class="tok-prop">assist</span><span class="tok-p">:</span> <span class="tok-bool">true</span><span class="tok-p">,</span> <span class="tok-prop">model</span><span class="tok-p">:</span> <span class="tok-str">'auto'</span> <span class="tok-p">},</span></div>
+                <div class="code-line"><span class="ln">6</span><span class="tok-p">});</span></div>
+                <div class="code-line"><span class="ln">7</span></div>
+                <div class="code-line ai-suggest"><span class="ln">8</span><span class="tok-ghost">// ✦ Finch AI: generate a typed route handler with validation</span></div>
+                <div class="code-line"><span class="ln">9</span><span class="tok-kw">export</span> <span class="tok-kw">async</span> <span class="tok-kw">function</span> <span class="tok-fn">handler</span><span class="tok-p">(</span><span class="tok-prop">req</span><span class="tok-p">:</span> <span class="tok-type">Request</span><span class="tok-p">) {</span></div>
+                <div class="code-line"><span class="ln">10</span>  <span class="tok-kw">const</span> <span class="tok-prop">data</span> <span class="tok-p">=</span> <span class="tok-kw">await</span> <span class="tok-prop">req</span><span class="tok-p">.</span><span class="tok-fn">json</span><span class="tok-p">();</span></div>
+                <div class="code-line"><span class="ln">11</span>  <span class="tok-kw">return</span> <span class="tok-prop">app</span><span class="tok-p">.</span><span class="tok-fn">respond</span><span class="tok-p">({</span> <span class="tok-prop">ok</span><span class="tok-p">:</span> <span class="tok-bool">true</span><span class="tok-p">,</span> <span class="tok-prop">data</span> <span class="tok-p">});</span></div>
+                <div class="code-line"><span class="ln">12</span><span class="tok-p">}</span><span class="ide-cursor"></span></div>
+              </div>
+              <div class="ide-ai-panel">
+                <div class="ide-ai-header">
+                  <span class="ai-spark">&#10022;</span> Finch AI
+                  <span class="ai-badge">inline</span>
+                </div>
+                <p class="ide-ai-msg">I can refactor this handler to add schema validation and typed error responses. Want me to apply it?</p>
+                <div class="ide-ai-actions">
+                  <span class="ai-pill apply">Apply</span>
+                  <span class="ai-pill">Explain</span>
+                  <span class="ai-pill">Copy</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="ide-statusbar">
+            <span class="status-left"><span class="status-branch">&#9095; main</span><span class="status-ok">&#10003; 0 problems</span></span>
+            <span class="status-right"><span>UTF-8</span><span>TypeScript</span><span>Finch AI: Ready</span></span>
+          </div>
+        </div>
+        <p class="preview-caption">The Finch Code workspace &mdash; designed for focus, built for speed.</p>
+      </div>
+    </section>
+    <!-- TRUST BAR -->
+    <section class="trust-bar">
+      <div class="container trust-inner">
+        <div class="trust-item">
+          <span class="trust-value">100%</span>
+          <span class="trust-label">Free forever</span>
+        </div>
+        <div class="trust-divider"></div>
+        <div class="trust-item">
+          <span class="trust-value">3</span>
+          <span class="trust-label">Platforms, native</span>
+        </div>
+        <div class="trust-divider"></div>
+        <div class="trust-item">
+          <span class="trust-value">AI</span>
+          <span class="trust-label">Built in, not bolted on</span>
+        </div>
+        <div class="trust-divider"></div>
+        <div class="trust-item">
+          <span class="trust-value">x64 + ARM</span>
+          <span class="trust-label">Every architecture</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head section-head-center">
+          <p class="eyebrow"><span class="eyebrow-dot"></span>Why Finch Code</p>
+          <h2 class="section-title">Everything you need.<br><span class="text-gradient">Nothing you don't.</span></h2>
+          <p class="section-lead">A modern IDE that respects your time, your workflow, and your hardware. Powerful out of the box, deeply customizable when you need it.</p>
+        </div>
+        <div class="features-grid">
+          <article class="feature-card feature-card-hero">
+            <div class="feature-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l1.8 4.8L18.5 8.5l-4.2 3.2L15.5 17 12 13.8 8.5 17l1.2-5.3L5.5 8.5l4.7-1.7L12 2z"/></svg>
+            </div>
+            <h3>AI-native workflow</h3>
+            <p>Intelligence where it matters. Inline completions, context-aware refactoring, natural language debugging, and automated test generation &mdash; built into the editor, not taped on as a plugin.</p>
+            <ul class="feature-list">
+              <li><span class="check">&#10003;</span> Inline completions &amp; chat</li>
+              <li><span class="check">&#10003;</span> Context-aware refactoring</li>
+              <li><span class="check">&#10003;</span> Bring your own model or key</li>
+            </ul>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/><line x1="14" y1="4" x2="10" y2="20"/></svg>
+            </div>
+            <h3>Multi-language, first class</h3>
+            <p>Syntax highlighting, IntelliSense, linting, and debugging for Python, TypeScript, Rust, Go, C/C++, Java, C#, and dozens more.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </div>
+            <h3>Native performance</h3>
+            <p>Fast startup, low memory overhead, and a responsive editor that stays out of your way &mdash; even on large projects.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/><path d="M6 8l3 3-3 3"/><line x1="11" y1="14" x2="15" y2="14"/></svg>
+            </div>
+            <h3>Built-in dev tools</h3>
+            <p>Integrated terminal, visual Git source control, and an extensible workflow &mdash; so you spend less time switching windows.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+            </div>
+            <h3>Yours to own</h3>
+            <p>Bring your own keys, connect local models, and keep control of your environment. No forced accounts, no lock-in.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-icon">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+            </div>
+            <h3>Free, actually</h3>
+            <p>100% free for personal, educational, and commercial use. No hidden paywalls, no trial timers, no "enterprise seat" surprises.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- LANGUAGES -->
+    <section class="section section-alt" id="languages">
+      <div class="container lang-layout">
+        <div class="lang-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span>Language support</p>
+          <h2 class="section-title">Speaks your<br><span class="text-gradient">stack.</span></h2>
+          <p class="section-lead">From systems programming to web frontends, Finch Code brings smart tooling to the languages you actually use.</p>
+          <p class="lang-note">And dozens more through extensions &amp; built-in language services.</p>
+        </div>
+        <div class="lang-grid">
+          <div class="lang-pill"><span class="lang-dot" style="--c:#f7df1e"></span>JavaScript</div>
+          <div class="lang-pill"><span class="lang-dot" style="--c:#3178c6"></span>TypeScript</div>
+          <div class="lang-pill"><span class="lang-dot" style="--c:#3776ab"></span>Python</div>
+          <div class="lang-pill"><span class="lang-dot" style="--c:#dea584"></span>Rust</div>
+          <div class="lang-pill"><span class="lang-dot" style="--c:#00add8"></span>Go</div>
+          <div class="lang-pill"><span class="lang-dot" style="--c:#f34b7d"></span>C++</div>
+          <div class="lang-pill"><span class="lang-dot" style="--c:#a8b9cc"></span>C</div>
+          <div class="lang-pill"><span class="lang-dot" style="--c:#b07219"></span>Java</div>
+          <div class="lang-pill"><span class="lang-dot" style="--c:#178600"></span>C#</div>
+          <div class="lang-pill"><span class="lang-dot" style="--c:#e34c26"></span>HTML/CSS</div>
+          <div class="lang-pill"><span class="lang-dot" style="--c:#e38c00"></span>SQL</div>
+          <div class="lang-pill"><span class="lang-dot" style="--c:#89e051"></span>Shell</div>
+          <div class="lang-pill"><span class="lang-dot" style="--c:#7e7eff"></span>PHP</div>
+          <div class="lang-pill"><span class="lang-dot" style="--c:#cc342d"></span>Ruby</div>
+          <div class="lang-pill"><span class="lang-dot" style="--c:#a97bff"></span>Kotlin</div>
+          <div class="lang-pill"><span class="lang-dot" style="--c:#f05138"></span>Swift</div>
+        </div>
+      </div>
+    </section>
+    <!-- PLATFORMS / DOWNLOAD -->
+    <section class="section" id="platforms">
+      <div class="container">
+        <div class="section-head section-head-center">
+          <p class="eyebrow"><span class="eyebrow-dot"></span>Cross-platform</p>
+          <h2 class="section-title">Your machine.<br><span class="text-gradient">Your OS.</span></h2>
+          <p class="section-lead">Native builds for every major desktop platform and architecture. Finch Code feels at home wherever you work.</p>
+        </div>
+        <div class="platform-grid">
+          <div class="platform-card">
+            <div class="platform-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.86 3.29.86.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.84M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+            </div>
+            <h3>macOS</h3>
+            <p class="platform-arch">Apple Silicon &amp; Intel</p>
+            <span class="platform-badge">Coming soon</span>
+          </div>
+          <div class="platform-card">
+            <div class="platform-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.45L9.84 4.5v6.63H3V5.45m0 13.1l6.84.95v-6.55H3v5.6M10.58 4.39L21 3v8.13H10.58V4.39m0 15.22V12.87H21V21l-10.42-1.39z"/></svg>
+            </div>
+            <h3>Windows</h3>
+            <p class="platform-arch">x64 &amp; ARM64</p>
+            <span class="platform-badge">Coming soon</span>
+          </div>
+          <div class="platform-card platform-card-active">
+            <div class="platform-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.504 0c-.155 0-.315.008-.48.021-4.226.333-3.105 4.807-3.17 6.298-.076 1.092-.3 1.953-1.05 3.02-.885 1.051-2.127 2.75-2.716 4.521-.278.832-.41 1.684-.287 2.489a.424.424 0 00-.11.135c-.26.268-.45.6-.663.839-.199.199-.485.267-.797.4-.313.136-.658.269-.864.68-.09.189-.136.394-.132.602 0 .199.027.4.055.536.058.399.116.728.04.97-.249.68-.28 1.145-.106 1.484.174.334.535.47.94.601.81.2 1.91.135 2.774.6.926.466 1.866.67 2.616.47.526-.116.97-.464 1.208-.946.587-.003 1.23-.269 2.26-.334.699-.058 1.574.267 2.577.2.025.134.063.198.114.333l.003.003c.391.778 1.113 1.132 1.884 1.071.771-.06 1.592-.536 2.257-1.306.631-.765 1.683-1.084 2.378-1.503.348-.199.629-.469.649-.853.023-.4-.2-.811-.714-1.376v-.097l-.003-.003c-.17-.2-.25-.535-.338-.926-.085-.401-.182-.786-.492-1.046h-.003c-.059-.054-.123-.067-.188-.135a.357.357 0 00-.19-.064c.431-1.278.264-2.55-.173-3.694-.533-1.41-1.465-2.638-2.175-3.483-.796-1.005-1.576-1.957-1.56-3.368.026-2.152.236-6.133-3.544-6.139z"/></svg>
+            </div>
+            <h3>Linux</h3>
+            <p class="platform-arch">x64 &amp; ARM64</p>
+            <span class="platform-badge available">Available now</span>
+          </div>
+        </div>
+
+        <!-- DOWNLOAD -->
+        <div class="download-block" id="download">
+          <div class="download-copy">
+            <h2 class="download-title">Get Finch Code</h2>
+            <p class="download-lead">Start building with an IDE that works the way you do. Linux builds are available now &mdash; macOS and Windows are on the way.</p>
+            <div class="download-linux">
+              <h3 class="download-subhead">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="vertical-align:-3px"><path d="M12.504 0c-.155 0-.315.008-.48.021-4.226.333-3.105 4.807-3.17 6.298-.076 1.092-.3 1.953-1.05 3.02-.885 1.051-2.127 2.75-2.716 4.521-.278.832-.41 1.684-.287 2.489a.424.424 0 00-.11.135c-.26.268-.45.6-.663.839-.199.199-.485.267-.797.4-.313.136-.658.269-.864.68-.09.189-.136.394-.132.602 0 .199.027.4.055.536.058.399.116.728.04.97-.249.68-.28 1.145-.106 1.484.174.334.535.47.94.601.81.2 1.91.135 2.774.6.926.466 1.866.67 2.616.47.526-.116.97-.464 1.208-.946.587-.003 1.23-.269 2.26-.334.699-.058 1.574.267 2.577.2.025.134.063.198.114.333l.003.003c.391.778 1.113 1.132 1.884 1.071.771-.06 1.592-.536 2.257-1.306.631-.765 1.683-1.084 2.378-1.503.348-.199.629-.469.649-.853.023-.4-.2-.811-.714-1.376v-.097l-.003-.003c-.17-.2-.25-.535-.338-.926-.085-.401-.182-.786-.492-1.046h-.003c-.059-.054-.123-.067-.188-.135a.357.357 0 00-.19-.064c.431-1.278.264-2.55-.173-3.694-.533-1.41-1.465-2.638-2.175-3.483-.796-1.005-1.576-1.957-1.56-3.368.026-2.152.236-6.133-3.544-6.139z"/></svg>
+                Linux
+              </h3>
+              <p class="download-note">Install with a single command (auto-detects x64 / ARM64):</p>
+              <div class="code-block">
+                <div class="code-block-bar">
+                  <span class="code-block-dot"></span><span class="code-block-dot"></span><span class="code-block-dot"></span>
+                  <span class="code-block-label">Terminal</span>
+                  <button class="copy-btn" data-copy="curl -fsSL https://raw.githubusercontent.com/finch-devsoft/finch-code/main/linux-dl/install.sh | bash" aria-label="Copy install command">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+                    <span>Copy</span>
+                  </button>
+                </div>
+                <pre class="code-block-pre"><code><span class="prompt">$</span> curl -fsSL https://raw.githubusercontent.com/finch-devsoft/finch-code/main/linux-dl/install.sh | bash</code></pre>
+              </div>
+              <div class="download-alt">
+                <a class="btn btn-primary btn-small" href="https://github.com/finch-devsoft/finch-code/releases/latest" target="_blank" rel="noopener">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                  Download from Releases
+                </a>
+                <a class="btn btn-ghost btn-small" href="https://github.com/finch-devsoft/finch-code" target="_blank" rel="noopener">View source</a>
+              </div>
+              <p class="download-fine">Supports x86_64 and aarch64 (ARM64). Installs to <code>~/.local/share/finch-code</code> with a launcher in <code>~/.local/bin</code>.</p>
+            </div>
+          </div>
+          <div class="download-aside">
+            <div class="aside-card">
+              <div class="aside-card-header">
+                <img src="/assets/logo-mark-square.png" alt="" width="28" height="28">
+                <span>Quick start</span>
+              </div>
+              <ol class="quickstart">
+                <li><span class="qs-num">1</span><span>Install Finch Code for your platform</span></li>
+                <li><span class="qs-num">2</span><span>Open a folder or clone a repo</span></li>
+                <li><span class="qs-num">3</span><span>Connect your AI model in Settings</span></li>
+                <li><span class="qs-num">4</span><span>Press <kbd>Ctrl</kbd>+<kbd>I</kbd> and build</span></li>
+              </ol>
+            </div>
+            <p class="aside-note">Free for personal, educational, and commercial use. See the <a href="https://github.com/finch-devsoft/finch-code/blob/main/LICENSE.md" target="_blank" rel="noopener">FCL license</a>.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="section final-cta">
+      <div class="container final-cta-inner">
+        <img src="/assets/logo-mark-square.png" alt="" class="final-cta-logo" width="72" height="72">
+        <h2 class="final-cta-title">Build something great.</h2>
+        <p class="final-cta-lead">A modern IDE that gets out of your way and helps when you need it. Free forever.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#download">Download Finch Code</a>
+          <a class="btn btn-secondary" href="https://github.com/finch-devsoft/finch-code" target="_blank" rel="noopener">Star on GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="footer-brand-mark">
+          <img src="/assets/logo-mark-square.png" alt="Finch Code" width="32" height="32">
+          <span class="brand-name">Finch <span class="brand-accent">Code</span></span>
+        </div>
+        <p class="footer-tagline">A fast, AI-native IDE by Finch Developer Software.</p>
+        <p class="footer-copy">&copy; 2026 Finch Developer Software. All rights reserved.</p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h4>Product</h4>
+          <a href="#features">Features</a>
+          <a href="#languages">Languages</a>
+          <a href="#download">Download</a>
+          <a href="https://github.com/finch-devsoft/finch-code/releases" target="_blank" rel="noopener">Releases</a>
+        </div>
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <a href="https://github.com/finch-devsoft/finch-code" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://github.com/finch-devsoft/finch-code/blob/main/README.md" target="_blank" rel="noopener">Documentation</a>
+          <a href="https://github.com/finch-devsoft/finch-code/issues" target="_blank" rel="noopener">Report an issue</a>
+          <a href="https://github.com/finch-devsoft/finch-code/blob/main/SECURITY.md" target="_blank" rel="noopener">Security</a>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <a href="https://github.com/finch-devsoft/finch-code/blob/main/LICENSE.md" target="_blank" rel="noopener">License (FCL)</a>
+          <a href="https://github.com/finch-devsoft/finch-code/blob/main/CODE_OF_CONDUCT.md" target="_blank" rel="noopener">Code of Conduct</a>
+        </div>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>Made with care for developers everywhere.</span>
+      <span class="footer-social">
+        <a href="https://github.com/finch-devsoft" target="_blank" rel="noopener" aria-label="Finch on GitHub">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.17 6.839 9.49.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.604-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0112 6.836c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.167 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg>
+        </a>
+      </span>
+    </div>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>
