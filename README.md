@@ -2,7 +2,7 @@
 
 Official landing page for **Finch Code** — a fast, AI-native IDE by Finch Developer Software.
 
-- **Live site:** https://finchcode.surge.sh
+- **Live site:** https://finchdev.surge.sh
 - **Product repo:** https://github.com/finch-devsoft/finch-code
 
 ## Deploy
@@ -10,7 +10,7 @@ Official landing page for **Finch Code** — a fast, AI-native IDE by Finch Deve
 This site is static (HTML/CSS/JS) and deployed to Surge.sh.
 
 ```bash
-npx surge . finchcode.surge.sh
+npx surge . finchdev.surge.sh
 ```
 
 ## Structure

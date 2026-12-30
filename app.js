@@ -787,13 +787,13 @@
       'PRODID:-//Finch Developer Software//Finch People Launch//EN',
       'CALSCALE:GREGORIAN',
       'BEGIN:VEVENT',
-      'UID:finch-people-' + year + '@finchcode.surge.sh',
+      'UID:finch-people-' + year + '@finchdev.surge.sh',
       'DTSTAMP:' + stamp + 'Z',
       'DTSTART;VALUE=DATE:' + dtStart,
       'DTEND;VALUE=DATE:' + dtEnd,
       'SUMMARY:Finch People — Coming January',
-      'DESCRIPTION:Finch People launches in January! Keep track of your developers\\, who you hired\\, who you didn\'t\\, and a bunch more. Details: https://finchcode.surge.sh/finch-people.html',
-      'URL:https://finchcode.surge.sh/finch-people.html',
+      'DESCRIPTION:Finch People launches in January! Keep track of your developers\\, who you hired\\, who you didn\'t\\, and a bunch more. Details: https://finchdev.surge.sh/finch-people.html',
+      'URL:https://finchdev.surge.sh/finch-people.html',
       'END:VEVENT',
       'END:VCALENDAR'
     ].join('\r\n');

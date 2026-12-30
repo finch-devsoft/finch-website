@@ -6,17 +6,17 @@
   <title>Finch Developer Software — The Finch IDE Family, Finch AI & Finch People (Coming January)</title>
   <meta name="description" content="The central hub for everything Finch: 11 specialized IDEs plus flagship Finch Code IDE — ALL, free local Ollama AI, Docker, real GitHub OAuth editing, and Finch People — Coming January.">
   <meta name="theme-color" content="#0a0d13">
-  <link rel="canonical" href="https://finchcode.surge.sh/">
+  <link rel="canonical" href="https://finchdev.surge.sh/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Finch Developer Software">
   <meta property="og:title" content="Finch Developer Software — The Finch IDE Family, Finch AI & Finch People (Coming January)">
   <meta property="og:description" content="The central hub for everything Finch: 11 specialized IDEs plus flagship Finch Code IDE — ALL, free local Ollama AI, Docker, real GitHub OAuth editing, and Finch People — Coming January.">
-  <meta property="og:url" content="https://finchcode.surge.sh/">
-  <meta property="og:image" content="https://finchcode.surge.sh/assets/og-image.png">
+  <meta property="og:url" content="https://finchdev.surge.sh/">
+  <meta property="og:image" content="https://finchdev.surge.sh/assets/og-image.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Finch Developer Software — The Finch IDE Family, Finch AI & Finch People (Coming January)">
   <meta name="twitter:description" content="The central hub for everything Finch: 11 specialized IDEs plus flagship Finch Code IDE — ALL, free local Ollama AI, Docker, real GitHub OAuth editing, and Finch People — Coming January.">
-  <meta name="twitter:image" content="https://finchcode.surge.sh/assets/og-image.png">
+  <meta name="twitter:image" content="https://finchdev.surge.sh/assets/og-image.png">
   <link rel="icon" href="/assets/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
@@ -34,18 +34,18 @@
     "@graph": [
       {
         "@type": "Organization",
-        "@id": "https://finchcode.surge.sh/#org",
+        "@id": "https://finchdev.surge.sh/#org",
         "name": "Finch Developer Software",
-        "url": "https://finchcode.surge.sh/",
-        "logo": "https://finchcode.surge.sh/assets/finch-emblem.png",
+        "url": "https://finchdev.surge.sh/",
+        "logo": "https://finchdev.surge.sh/assets/finch-emblem.png",
         "sameAs": ["https://github.com/finch-devsoft"]
       },
       {
         "@type": "WebSite",
-        "@id": "https://finchcode.surge.sh/#website",
-        "url": "https://finchcode.surge.sh/",
+        "@id": "https://finchdev.surge.sh/#website",
+        "url": "https://finchdev.surge.sh/",
         "name": "Finch Developer Software",
-        "publisher": { "@id": "https://finchcode.surge.sh/#org" }
+        "publisher": { "@id": "https://finchdev.surge.sh/#org" }
       },
       {
         "@type": "ItemList",
@@ -548,13 +548,13 @@ OpenRouter         One key, hundreds of models
               </div>
             </div>
             <pre id="docker-pre-sh" class="docker-tab-panel"># Install Docker Engine/Desktop + Compose + finch-docker helper on any platform:
-curl -fsSL https://finchcode.surge.sh/docker.sh | bash
+curl -fsSL https://finchdev.surge.sh/docker.sh | bash
 
 # Non-interactive + verify hello-world:
-curl -fsSL https://finchcode.surge.sh/docker.sh | bash -s -- --yes --verify
+curl -fsSL https://finchdev.surge.sh/docker.sh | bash -s -- --yes --verify
 
 # Check Docker status only (no changes):
-curl -fsSL https://finchcode.surge.sh/docker.sh | bash -s -- --check</pre>
+curl -fsSL https://finchdev.surge.sh/docker.sh | bash -s -- --check</pre>
             <pre id="docker-pre-ps" class="docker-tab-panel hidden"># Windows 10 1809+ / Windows 11 (PowerShell):
 irm https://raw.githubusercontent.com/finch-devsoft/finch-code/main/windows-dl/docker.ps1 | iex
 
@@ -670,7 +670,7 @@ finch docker run --product finch-pyde /path/to/project
           </div>
           <p style="color:var(--muted);font-size:0.9rem">One-line installer per product (supports x64 and ARM64) or download standalone archives from Releases.</p>
           <div class="cmd-block" data-cmd="curl -fsSL https://raw.githubusercontent.com/finch-devsoft/finch-code/main/linux-dl/install.sh | bash -s -- finch-pyde">curl -fsSL https://raw.githubusercontent.com/finch-devsoft/finch-code/main/linux-dl/install.sh | bash -s -- finch-pyde</div>
-          <div class="cmd-block" data-cmd="curl -fsSL https://finchcode.surge.sh/docker.sh | bash">curl -fsSL https://finchcode.surge.sh/docker.sh | bash</div>
+          <div class="cmd-block" data-cmd="curl -fsSL https://finchdev.surge.sh/docker.sh | bash">curl -fsSL https://finchdev.surge.sh/docker.sh | bash</div>
           <div style="font-size:0.88rem;color:var(--text-2);background:var(--surface-2);border:1px solid var(--border);border-radius:10px;padding:12px 14px">
             <strong style="color:#fda4af">Red Hat-based distros are NOT supported.</strong> RHEL, Fedora, CentOS, Rocky Linux, and AlmaLinux are explicitly unsupported and blocked by the Linux installer. Use Debian, Ubuntu, Arch, or compatible non-Red Hat distributions.
           </div>
@@ -889,7 +889,7 @@ finch docker run --product finch-pyde /path/to/project
         </div>
         <div class="faq-item">
           <button class="faq-q" type="button" aria-expanded="false"><span>How do Docker, docker.sh, and the Docker IDE fit together?</span><span class="faq-plus">+</span></button>
-          <div class="faq-a"><div class="faq-a-inner"><p>You can use Docker <em>with</em> the IDEs through the built-in Docker panel and helper commands, or run Finch IDE project environments <em>inside</em> Docker containers with live shared folders. The <code>docker.sh</code> script (<code>curl -fsSL https://finchcode.surge.sh/docker.sh | bash</code>) sets up Docker and the <code>finch-docker</code> helper on any platform, and the dedicated <strong>Finch Docker Support IDE</strong> gives container-heavy workflows their own home.</p></div></div>
+          <div class="faq-a"><div class="faq-a-inner"><p>You can use Docker <em>with</em> the IDEs through the built-in Docker panel and helper commands, or run Finch IDE project environments <em>inside</em> Docker containers with live shared folders. The <code>docker.sh</code> script (<code>curl -fsSL https://finchdev.surge.sh/docker.sh | bash</code>) sets up Docker and the <code>finch-docker</code> helper on any platform, and the dedicated <strong>Finch Docker Support IDE</strong> gives container-heavy workflows their own home.</p></div></div>
         </div>
         <div class="faq-item">
           <button class="faq-q" type="button" aria-expanded="false"><span>When does Finch People launch?</span><span class="faq-plus">+</span></button>

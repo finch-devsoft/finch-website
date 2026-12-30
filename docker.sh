@@ -2,7 +2,7 @@
 # Finch Code — Cross-platform Docker setup script (docker.sh)
 # Download & run:
 #   curl -fsSL https://raw.githubusercontent.com/finch-devsoft/finch-code/main/docker.sh | bash
-#   curl -fsSL https://finchcode.surge.sh/docker.sh | bash
+#   curl -fsSL https://finchdev.surge.sh/docker.sh | bash
 # On Windows: run in Git Bash / WSL, or use PowerShell: windows-dl/docker.ps1
 #
 # What it does:
