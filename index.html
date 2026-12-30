@@ -1,456 +1,1019 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Finch Code — The AI-native IDE, free forever</title>
-  <meta name="description" content="Finch Code is a fast, AI-native integrated development environment by Finch Developer Software. Intelligent code completion, refactoring, debugging, and multi-language support. Free forever.">
-  <meta name="theme-color" content="#0b0f14">
-  <meta property="og:title" content="Finch Code — The AI-native IDE">
-  <meta property="og:description" content="A fast, AI-native IDE built for modern software engineering. Free forever for personal and commercial use.">
-  <meta property="og:image" content="https://finchcode.surge.sh/assets/og-image.png">
+  <title>Finch Developer Software — The Finch IDE Family, Finch AI & Finch People (Coming January)</title>
+  <meta name="description" content="The central hub for everything Finch: 11 specialized IDEs plus flagship Finch Code IDE — ALL, free local Ollama AI, Docker, real GitHub OAuth editing, and Finch People — Coming January.">
+  <meta name="theme-color" content="#0a0d13">
+  <link rel="canonical" href="https://finchcode.surge.sh/">
   <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Finch Developer Software">
+  <meta property="og:title" content="Finch Developer Software — The Finch IDE Family, Finch AI & Finch People (Coming January)">
+  <meta property="og:description" content="The central hub for everything Finch: 11 specialized IDEs plus flagship Finch Code IDE — ALL, free local Ollama AI, Docker, real GitHub OAuth editing, and Finch People — Coming January.">
   <meta property="og:url" content="https://finchcode.surge.sh/">
+  <meta property="og:image" content="https://finchcode.surge.sh/assets/og-image.png">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Finch Developer Software — The Finch IDE Family, Finch AI & Finch People (Coming January)">
+  <meta name="twitter:description" content="The central hub for everything Finch: 11 specialized IDEs plus flagship Finch Code IDE — ALL, free local Ollama AI, Docker, real GitHub OAuth editing, and Finch People — Coming January.">
+  <meta name="twitter:image" content="https://finchcode.surge.sh/assets/og-image.png">
   <link rel="icon" href="/assets/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/fonts/fonts.css">
   <link rel="stylesheet" href="/styles.css">
+  <link rel="preload" as="image" href="/assets/finch-emblem-64.png">
+  <script>
+    (function(){try{var t=localStorage.getItem('finch-site-theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://finchcode.surge.sh/#org",
+        "name": "Finch Developer Software",
+        "url": "https://finchcode.surge.sh/",
+        "logo": "https://finchcode.surge.sh/assets/finch-emblem.png",
+        "sameAs": ["https://github.com/finch-devsoft"]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://finchcode.surge.sh/#website",
+        "url": "https://finchcode.surge.sh/",
+        "name": "Finch Developer Software",
+        "publisher": { "@id": "https://finchcode.surge.sh/#org" }
+      },
+      {
+        "@type": "ItemList",
+        "name": "The Finch IDE Family",
+        "numberOfItems": 12,
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "item": { "@type": "SoftwareApplication", "name": "Finch Code IDE", "applicationCategory": "DeveloperApplication", "operatingSystem": "macOS 12+, Windows 10/11, Linux", "description": "Flagship all-language Finch IDE.", "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } } },
+          { "@type": "ListItem", "position": 2, "item": { "@type": "SoftwareApplication", "name": "Finch Script", "applicationCategory": "DeveloperApplication", "operatingSystem": "macOS 12+, Windows 10/11, Linux" } },
+          { "@type": "ListItem", "position": 3, "item": { "@type": "SoftwareApplication", "name": "Finch Pyde", "applicationCategory": "DeveloperApplication", "operatingSystem": "macOS 12+, Windows 10/11, Linux" } },
+          { "@type": "ListItem", "position": 4, "item": { "@type": "SoftwareApplication", "name": "Finch Rustygo", "applicationCategory": "DeveloperApplication", "operatingSystem": "macOS 12+, Windows 10/11, Linux" } },
+          { "@type": "ListItem", "position": 5, "item": { "@type": "SoftwareApplication", "name": "Finch CMonster", "applicationCategory": "DeveloperApplication", "operatingSystem": "macOS 12+, Windows 10/11, Linux" } },
+          { "@type": "ListItem", "position": 6, "item": { "@type": "SoftwareApplication", "name": "Finch Cup of Java", "applicationCategory": "DeveloperApplication", "operatingSystem": "macOS 12+, Windows 10/11, Linux" } },
+          { "@type": "ListItem", "position": 7, "item": { "@type": "SoftwareApplication", "name": "Finch Database", "applicationCategory": "DeveloperApplication", "operatingSystem": "macOS 12+, Windows 10/11, Linux" } },
+          { "@type": "ListItem", "position": 8, "item": { "@type": "SoftwareApplication", "name": "Finch Webby", "applicationCategory": "DeveloperApplication", "operatingSystem": "macOS 12+, Windows 10/11, Linux" } },
+          { "@type": "ListItem", "position": 9, "item": { "@type": "SoftwareApplication", "name": "Finch Shell", "applicationCategory": "DeveloperApplication", "operatingSystem": "macOS 12+, Windows 10/11, Linux" } },
+          { "@type": "ListItem", "position": 10, "item": { "@type": "SoftwareApplication", "name": "Finch Docker Support IDE", "applicationCategory": "DeveloperApplication", "operatingSystem": "macOS 12+, Windows 10/11, Linux" } },
+          { "@type": "ListItem", "position": 11, "item": { "@type": "SoftwareApplication", "name": "Finch PHP IDE", "applicationCategory": "DeveloperApplication", "operatingSystem": "macOS 12+, Windows 10/11, Linux" } },
+          { "@type": "ListItem", "position": 12, "item": { "@type": "SoftwareApplication", "name": "Finch Etcetera", "applicationCategory": "DeveloperApplication", "operatingSystem": "macOS 12+, Windows 10/11, Linux" } }
+        ]
+      }
+    ]
+  }
+  </script><script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      { "@type": "Question", "name": "When is Finch People coming?", "acceptedAnswer": { "@type": "Answer", "text": "Finch People — Coming January. It is a new tool from Finch Developer Software to keep track of your developers, who you hired, who you didn't, and a bunch more." } },
+      { "@type": "Question", "name": "Which operating systems do Finch IDEs support?", "acceptedAnswer": { "@type": "Answer", "text": "macOS 12.0 Monterey or newer; Windows 10 64-bit version 1809 (build 17763) or later and Windows 11 (x64 and ARM64); Linux Debian, Ubuntu, Arch and other non-Red Hat distributions. Red Hat-based distros such as RHEL, Fedora, CentOS, Rocky Linux, and AlmaLinux are not supported. Raspberry Pi 4 and 5 are supported on 64-bit Ubuntu or Raspberry Pi OS using ARM64 builds." } },
+      { "@type": "Question", "name": "How much RAM does Finch Code IDE — ALL need?", "acceptedAnswer": { "@type": "Answer", "text": "Minimum 1.5 GB RAM. It is a big app and not ideal for everyone or low-RAM machines; Finch checks total RAM in GB at startup and warns below 1.5 GB. The other 11 focused IDEs target around 1 GB RAM." } }
+    ]
+  }
+  </script>
 </head>
-<body>
-  <!-- NAV -->
-  <header class="site-header">
-    <nav class="nav container">
-      <a class="brand" href="#top" aria-label="Finch Code home">
-        <img src="/assets/logo-mark-square.png" alt="Finch Code" class="brand-mark" width="38" height="38">
-        <span class="brand-name">Finch <span class="brand-accent">Code</span></span>
+<body data-page="home">
+  <a class="skip-link" href="#main" style="position:absolute;left:-9999px;top:0;background:var(--accent);color:#fff;padding:10px 16px;z-index:1000;border-radius:0 0 8px 0" onfocus="this.style.left='8px';this.style.top='8px'" onblur="this.style.left='-9999px'">Skip to content</a>
+
+  <div class="announce" id="announce-banner" role="region" aria-label="Product announcement">
+    <div class="announce-inner">
+      <span class="announce-tag">Coming January</span>
+      <span>We will release a new tool soon: <strong>Finch People</strong> — keep track of your developers, who you hired, who you didn't, and a bunch more.</span>
+      <a class="announce-cta" href="/finch-people.html">See Finch People <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+      <button class="announce-close" id="announce-close" type="button" aria-label="Dismiss announcement"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+  </div>
+  <header class="site-header" id="site-header">
+    <div class="container nav-bar">
+      <a class="brand" href="/" aria-label="Finch Developer Software home">
+        <img src="/assets/finch-emblem-64.png" alt="Finch logo" width="36" height="36">
+        <span>
+          <span class="brand-word">Finch</span>
+          <span class="brand-sub">Developer Software</span>
+        </span>
       </a>
-      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
-        <span></span><span></span><span></span>
-      </button>
-      <div class="nav-links" id="nav-links">
-        <a href="#features">Features</a>
-        <a href="#languages">Languages</a>
-        <a href="#platforms">Platforms</a>
-        <a href="#download" class="nav-cta">Download</a>
-        <a href="https://github.com/finch-devsoft/finch-code" class="nav-github" target="_blank" rel="noopener" aria-label="GitHub">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.17 6.839 9.49.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.604-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0112 6.836c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.167 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg>
-        </a>
-      </div>
-    </nav>
-  </header>
-
-  <main id="top">
-    <!-- HERO -->
-    <section class="hero">
-      <div class="hero-glow hero-glow-a"></div>
-      <div class="hero-glow hero-glow-b"></div>
-      <div class="container hero-inner">
-        <p class="eyebrow hero-eyebrow">
-          <span class="eyebrow-dot"></span>
-          By Finch Developer Software
-        </p>
-        <h1 class="hero-title">
-          Code at the speed<br><span class="text-gradient">of thought.</span>
-        </h1>
-        <p class="hero-lead">
-          Finch Code is a fast, AI-native IDE (VS Code-style) with a built-in terminal, Git tools, and a free lightweight AI included.
-          Built-in terminal, Finch Lite AI (free, no key), smart editing, and native performance &mdash; <strong>free forever</strong>.
-        </p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#download">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-            Download Finch Code
-          </a>
-          <a class="btn btn-secondary" href="https://github.com/finch-devsoft/finch-code" target="_blank" rel="noopener">
-            View on GitHub
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M7 7h10v10"/></svg>
-          </a>
-        </div>
-        <div class="hero-meta">
-          <span class="meta-pill"><span class="meta-dot"></span>Free forever</span>
-          <span class="meta-pill">macOS &middot; Windows &middot; Linux</span>
-          <span class="meta-pill">Raspberry Pi 4/5 lightweight</span>
-        </div>
-      </div>
-
-      <!-- IDE PREVIEW -->
-      <div class="container hero-preview-wrap">
-        <div class="ide-window">
-          <div class="ide-titlebar">
-            <div class="ide-dots"><span></span><span></span><span></span></div>
-            <div class="ide-titlebar-center">
-              <span class="ide-tab active">app.ts</span>
-              <span class="ide-tab">finch.config.ts</span>
-              <span class="ide-tab dim">README.md</span>
-            </div>
-            <div class="ide-titlebar-right">Finch Code</div>
-          </div>
-          <div class="ide-body">
-            <aside class="ide-sidebar">
-              <div class="ide-sidebar-icon active" title="Explorer">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 7v10a2 2 0 002 2h14a2 2 0 002-2V9a2 2 0 00-2-2h-6l-2-2H5a2 2 0 00-2 2z"/></svg>
-              </div>
-              <div class="ide-sidebar-icon" title="Search">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-              </div>
-              <div class="ide-sidebar-icon" title="Source Control">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="6" cy="6" r="2"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/><path d="M6 8v8a2 2 0 002 2h8"/></svg>
-              </div>
-              <div class="ide-sidebar-icon ai-icon" title="Finch AI">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 2l1.8 4.8L18.5 8.5l-4.2 3.2L15.5 17 12 13.8 8.5 17l1.2-5.3L5.5 8.5l4.7-1.7L12 2z"/></svg>
-              </div>
-              <div class="ide-sidebar-spacer"></div>
-              <div class="ide-sidebar-icon" title="Settings">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="3"/><path d="M19 12a7 7 0 00-.1-1l2.1-1.6-1.5-2.6-2.4 1a7 7 0 00-1.7-1l-.4-2.6h-3l-.4 2.6a7 7 0 00-1.7 1l-2.4-1-1.5 2.6L5.1 11a7 7 0 000 2l-2.1 1.6 1.5 2.6 2.4-1a7 7 0 001.7 1l.4 2.6h3l.4-2.6a7 7 0 001.7-1l2.4 1 1.5-2.6L18.9 13a7 7 0 00.1-1z"/></svg>
-              </div>
-            </aside>
-            <div class="ide-explorer">
-              <div class="ide-explorer-title">EXPLORER</div>
-              <div class="ide-tree">
-                <div class="ide-tree-item folder open"><span class="caret">&#9662;</span> finch-app</div>
-                <div class="ide-tree-item file indent"><span class="file-dot ts"></span> app.ts</div>
-                <div class="ide-tree-item file indent muted"><span class="file-dot ts"></span> finch.config.ts</div>
-                <div class="ide-tree-item file indent muted"><span class="file-dot json"></span> package.json</div>
-                <div class="ide-tree-item file indent muted"><span class="file-dot md"></span> README.md</div>
-              </div>
-            </div>
-            <div class="ide-editor">
-              <div class="ide-code">
-                <div class="code-line"><span class="ln">1</span><span class="tok-kw">import</span> <span class="tok-p">{ createApp }</span> <span class="tok-kw">from</span> <span class="tok-str">'finch'</span><span class="tok-p">;</span></div>
-                <div class="code-line"><span class="ln">2</span></div>
-                <div class="code-line"><span class="ln">3</span><span class="tok-kw">const</span> <span class="tok-fn">app</span> <span class="tok-p">=</span> <span class="tok-fn">createApp</span><span class="tok-p">({</span></div>
-                <div class="code-line"><span class="ln">4</span>  <span class="tok-prop">name</span><span class="tok-p">:</span> <span class="tok-str">'my-project'</span><span class="tok-p">,</span></div>
-                <div class="code-line"><span class="ln">5</span>  <span class="tok-prop">ai</span><span class="tok-p">:</span> <span class="tok-p">{</span> <span class="tok-prop">assist</span><span class="tok-p">:</span> <span class="tok-bool">true</span><span class="tok-p">,</span> <span class="tok-prop">model</span><span class="tok-p">:</span> <span class="tok-str">'auto'</span> <span class="tok-p">},</span></div>
-                <div class="code-line"><span class="ln">6</span><span class="tok-p">});</span></div>
-                <div class="code-line"><span class="ln">7</span></div>
-                <div class="code-line ai-suggest"><span class="ln">8</span><span class="tok-ghost">// ✦ Finch AI: generate a typed route handler with validation</span></div>
-                <div class="code-line"><span class="ln">9</span><span class="tok-kw">export</span> <span class="tok-kw">async</span> <span class="tok-kw">function</span> <span class="tok-fn">handler</span><span class="tok-p">(</span><span class="tok-prop">req</span><span class="tok-p">:</span> <span class="tok-type">Request</span><span class="tok-p">) {</span></div>
-                <div class="code-line"><span class="ln">10</span>  <span class="tok-kw">const</span> <span class="tok-prop">data</span> <span class="tok-p">=</span> <span class="tok-kw">await</span> <span class="tok-prop">req</span><span class="tok-p">.</span><span class="tok-fn">json</span><span class="tok-p">();</span></div>
-                <div class="code-line"><span class="ln">11</span>  <span class="tok-kw">return</span> <span class="tok-prop">app</span><span class="tok-p">.</span><span class="tok-fn">respond</span><span class="tok-p">({</span> <span class="tok-prop">ok</span><span class="tok-p">:</span> <span class="tok-bool">true</span><span class="tok-p">,</span> <span class="tok-prop">data</span> <span class="tok-p">});</span></div>
-                <div class="code-line"><span class="ln">12</span><span class="tok-p">}</span><span class="ide-cursor"></span></div>
-              </div>
-              <div class="ide-ai-panel">
-                <div class="ide-ai-header">
-                  <span class="ai-spark">&#10022;</span> Finch AI
-                  <span class="ai-badge">inline</span>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links">
+          <li class="nav-item has-mega" data-nav-item>
+            <button class="nav-link active" type="button" data-mega-toggle aria-expanded="false" aria-controls="mega-products">
+              Products <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div class="mega-panel mega-wide" id="mega-products" role="menu" aria-label="Finch products">
+              <div class="mega-grid" style="grid-template-columns: 1.15fr 1.15fr 1.05fr 240px;">
+                <div>
+                  <div class="mega-col-title">IDE Family · Popular</div>
+                  <ul class="mega-list" id="mega-ides-a"></ul>
                 </div>
-                <p class="ide-ai-msg">I can refactor this handler to add schema validation and typed error responses. Want me to apply it?</p>
-                <div class="ide-ai-actions">
-                  <span class="ai-pill apply">Apply</span>
-                  <span class="ai-pill">Explain</span>
-                  <span class="ai-pill">Copy</span>
+                <div>
+                  <div class="mega-col-title">More Specialized IDEs</div>
+                  <ul class="mega-list" id="mega-ides-b"></ul>
+                </div>
+                <div>
+                  <div class="mega-col-title">Platform &amp; Capabilities</div>
+                  <ul class="mega-list">
+                    <li><a class="mega-link" href="/#ai"><span class="mega-ico-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3Z"/><path d="m19 15 .9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9L19 15Z"/></svg></span><span class="mega-link-text"><strong>Finch AI</strong><span>Free local Ollama + API keys</span></span></a></li>
+                    <li><a class="mega-link" href="/#docker"><span class="mega-ico-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg></span><span class="mega-link-text"><strong>Docker &amp; Containers</strong><span>Built-in Docker + docker.sh</span></span></a></li>
+                    <li><a class="mega-link" href="/#github"><span class="mega-ico-box"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.7 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.81 1.18 1.84 1.18 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg></span><span class="mega-link-text"><strong>GitHub OAuth</strong><span>Browse, edit &amp; commit remotely</span></span></a></li>
+                    <li><a class="mega-link" href="/#sync"><span class="mega-ico-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-15.5 6.3L3 16"/><path d="M3 21v-5h5"/><path d="M3 12a9 9 0 0 1 15.5-6.3L21 8"/><path d="M21 3v5h-5"/></svg></span><span class="mega-link-text"><strong>Cross-IDE Sync</strong><span>Shared live folders</span></span></a></li>
+                    <li><a class="mega-link" href="/#upgrades"><span class="mega-ico-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 17 6-6-6-6"/><path d="M12 19h8"/></svg></span><span class="mega-link-text"><strong>Install &amp; Upgrade</strong><span>APT, Homebrew, installers</span></span></a></li>
+                    <li><a class="mega-link" href="/#family"><span class="mega-ico-box"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg></span><span class="mega-link-text"><strong>All 12 IDEs →</strong><span>Compare &amp; filter the family</span></span></a></li>
+                  </ul>
+                </div>
+                <div>
+                  <div class="mega-col-title">New from Finch</div>
+                  <a class="mega-feature-card" href="/finch-people.html">
+                    <img src="/assets/finch-people-icon-256.png" alt="Finch People icon">
+                    <span class="pill pill-people" style="align-self:flex-start">Coming January</span>
+                    <h4>Finch People</h4>
+                    <p>Track your developers, who you hired, who you didn’t — and a bunch more.</p>
+                    <span class="btn-link" style="font-size:0.82rem">Explore Finch People <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span>
+                  </a>
                 </div>
               </div>
             </div>
-          </div>
-          <div class="ide-statusbar">
-            <span class="status-left"><span class="status-branch">&#9095; main</span><span class="status-ok">&#10003; 0 problems</span></span>
-            <span class="status-right"><span>UTF-8</span><span>TypeScript</span><span>Finch AI: Ready</span></span>
-          </div>
-        </div>
-        <p class="preview-caption">The Finch Code workspace &mdash; designed for focus, built for speed.</p>
-      </div>
-    </section>
-    <!-- TRUST BAR -->
-    <section class="trust-bar">
-      <div class="container trust-inner">
-        <div class="trust-item">
-          <span class="trust-value">100%</span>
-          <span class="trust-label">Free forever</span>
-        </div>
-        <div class="trust-divider"></div>
-        <div class="trust-item">
-          <span class="trust-value">3</span>
-          <span class="trust-label">Platforms, native</span>
-        </div>
-        <div class="trust-divider"></div>
-        <div class="trust-item">
-          <span class="trust-value">AI</span>
-          <span class="trust-label">Built in, not bolted on</span>
-        </div>
-        <div class="trust-divider"></div>
-        <div class="trust-item">
-          <span class="trust-value">x64 + ARM</span>
-          <span class="trust-label">Every architecture</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- FEATURES -->
-    <section class="section" id="features">
-      <div class="container">
-        <div class="section-head section-head-center">
-          <p class="eyebrow"><span class="eyebrow-dot"></span>Why Finch Code</p>
-          <h2 class="section-title">Everything you need.<br><span class="text-gradient">Nothing you don't.</span></h2>
-          <p class="section-lead">A modern IDE that respects your time, your workflow, and your hardware. Powerful out of the box, deeply customizable when you need it.</p>
-        </div>
-        <div class="features-grid">
-          <article class="feature-card feature-card-hero">
-            <div class="feature-icon">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l1.8 4.8L18.5 8.5l-4.2 3.2L15.5 17 12 13.8 8.5 17l1.2-5.3L5.5 8.5l4.7-1.7L12 2z"/></svg>
-            </div>
-            <h3>AI-native workflow</h3>
-            <p>Intelligence where it matters. Inline completions, context-aware refactoring, natural language debugging, and automated test generation &mdash; built into the editor, not taped on as a plugin.</p>
-            <ul class="feature-list">
-              <li><span class="check">&#10003;</span> Inline completions &amp; chat</li>
-              <li><span class="check">&#10003;</span> Context-aware refactoring</li>
-              <li><span class="check">&#10003;</span> Bring your own model or key</li>
-            </ul>
-          </article>
-          <article class="feature-card">
-            <div class="feature-icon">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/><line x1="14" y1="4" x2="10" y2="20"/></svg>
-            </div>
-            <h3>Multi-language, first class</h3>
-            <p>Syntax highlighting, IntelliSense, linting, and debugging for Python, TypeScript, Rust, Go, C/C++, Java, C#, and dozens more.</p>
-          </article>
-          <article class="feature-card">
-            <div class="feature-icon">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-            </div>
-            <h3>Native performance</h3>
-            <p>Fast startup, low memory overhead, and a responsive editor that stays out of your way &mdash; even on large projects.</p>
-          </article>
-          <article class="feature-card">
-            <div class="feature-icon">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/><path d="M6 8l3 3-3 3"/><line x1="11" y1="14" x2="15" y2="14"/></svg>
-            </div>
-            <h3>Built-in dev tools</h3>
-            <p>Integrated terminal, visual Git source control, and an extensible workflow &mdash; so you spend less time switching windows.</p>
-          </article>
-          <article class="feature-card">
-            <div class="feature-icon">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
-            </div>
-            <h3>Yours to own</h3>
-            <p>Bring your own keys, connect local models, and keep control of your environment. No forced accounts, no lock-in.</p>
-          </article>
-          <article class="feature-card">
-            <div class="feature-icon">
-              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
-            </div>
-            <h3>Free, actually</h3>
-            <p>100% free for personal, educational, and commercial use. No hidden paywalls, no trial timers, no "enterprise seat" surprises.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- LANGUAGES -->
-    <section class="section section-alt" id="languages">
-      <div class="container lang-layout">
-        <div class="lang-copy">
-          <p class="eyebrow"><span class="eyebrow-dot"></span>Language support</p>
-          <h2 class="section-title">Speaks your<br><span class="text-gradient">stack.</span></h2>
-          <p class="section-lead">From systems programming to web frontends, Finch Code brings smart tooling to the languages you actually use.</p>
-          <p class="lang-note">And dozens more through extensions &amp; built-in language services.</p>
-        </div>
-        <div class="lang-grid">
-          <div class="lang-pill"><span class="lang-dot" style="--c:#f7df1e"></span>JavaScript</div>
-          <div class="lang-pill"><span class="lang-dot" style="--c:#3178c6"></span>TypeScript</div>
-          <div class="lang-pill"><span class="lang-dot" style="--c:#3776ab"></span>Python</div>
-          <div class="lang-pill"><span class="lang-dot" style="--c:#dea584"></span>Rust</div>
-          <div class="lang-pill"><span class="lang-dot" style="--c:#00add8"></span>Go</div>
-          <div class="lang-pill"><span class="lang-dot" style="--c:#f34b7d"></span>C++</div>
-          <div class="lang-pill"><span class="lang-dot" style="--c:#a8b9cc"></span>C</div>
-          <div class="lang-pill"><span class="lang-dot" style="--c:#b07219"></span>Java</div>
-          <div class="lang-pill"><span class="lang-dot" style="--c:#178600"></span>C#</div>
-          <div class="lang-pill"><span class="lang-dot" style="--c:#e34c26"></span>HTML/CSS</div>
-          <div class="lang-pill"><span class="lang-dot" style="--c:#e38c00"></span>SQL</div>
-          <div class="lang-pill"><span class="lang-dot" style="--c:#89e051"></span>Shell</div>
-          <div class="lang-pill"><span class="lang-dot" style="--c:#7e7eff"></span>PHP</div>
-          <div class="lang-pill"><span class="lang-dot" style="--c:#cc342d"></span>Ruby</div>
-          <div class="lang-pill"><span class="lang-dot" style="--c:#a97bff"></span>Kotlin</div>
-          <div class="lang-pill"><span class="lang-dot" style="--c:#f05138"></span>Swift</div>
-        </div>
-      </div>
-    </section>
-    <!-- PLATFORMS / DOWNLOAD -->
-    <section class="section" id="platforms">
-      <div class="container">
-        <div class="section-head section-head-center">
-          <p class="eyebrow"><span class="eyebrow-dot"></span>Cross-platform</p>
-          <h2 class="section-title">Your machine.<br><span class="text-gradient">Your OS.</span></h2>
-          <p class="section-lead">Native builds for every major desktop platform and architecture. Finch Code feels at home wherever you work.</p>
-        </div>
-        <div class="platform-grid">
-          <div class="platform-card platform-card-active">
-            <div class="platform-icon">
-              <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.86 3.29.86.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.84M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
-            </div>
-            <h3>macOS</h3>
-            <p class="platform-arch">Apple Silicon &amp; Intel</p>
-            <span class="platform-badge available">Available</span>
-          </div>
-          <div class="platform-card platform-card-active">
-            <div class="platform-icon">
-              <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.45L9.84 4.5v6.63H3V5.45m0 13.1l6.84.95v-6.55H3v5.6M10.58 4.39L21 3v8.13H10.58V4.39m0 15.22V12.87H21V21l-10.42-1.39z"/></svg>
-            </div>
-            <h3>Windows</h3>
-            <p class="platform-arch">x64 &amp; ARM64</p>
-            <span class="platform-badge available">Available</span>
-          </div>
-          <div class="platform-card platform-card-active">
-            <div class="platform-icon">
-              <svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.504 0c-.155 0-.315.008-.48.021-4.226.333-3.105 4.807-3.17 6.298-.076 1.092-.3 1.953-1.05 3.02-.885 1.051-2.127 2.75-2.716 4.521-.278.832-.41 1.684-.287 2.489a.424.424 0 00-.11.135c-.26.268-.45.6-.663.839-.199.199-.485.267-.797.4-.313.136-.658.269-.864.68-.09.189-.136.394-.132.602 0 .199.027.4.055.536.058.399.116.728.04.97-.249.68-.28 1.145-.106 1.484.174.334.535.47.94.601.81.2 1.91.135 2.774.6.926.466 1.866.67 2.616.47.526-.116.97-.464 1.208-.946.587-.003 1.23-.269 2.26-.334.699-.058 1.574.267 2.577.2.025.134.063.198.114.333l.003.003c.391.778 1.113 1.132 1.884 1.071.771-.06 1.592-.536 2.257-1.306.631-.765 1.683-1.084 2.378-1.503.348-.199.629-.469.649-.853.023-.4-.2-.811-.714-1.376v-.097l-.003-.003c-.17-.2-.25-.535-.338-.926-.085-.401-.182-.786-.492-1.046h-.003c-.059-.054-.123-.067-.188-.135a.357.357 0 00-.19-.064c.431-1.278.264-2.55-.173-3.694-.533-1.41-1.465-2.638-2.175-3.483-.796-1.005-1.576-1.957-1.56-3.368.026-2.152.236-6.133-3.544-6.139z"/></svg>
-            </div>
-            <h3>Linux</h3>
-            <p class="platform-arch">x64 &amp; ARM64</p>
-            <span class="platform-badge available">Available</span>
-          </div>
-        </div>
-
-        <!-- DOWNLOAD -->
-        <div class="download-block" id="download">
-          <div class="download-copy">
-            <h2 class="download-title">Get Finch Code</h2>
-            <p class="download-lead">Download Finch Code for your platform. Free forever for personal and commercial use.</p>
-
-            <div class="download-group">
-              <h3 class="download-subhead">macOS</h3>
-              <p class="download-note"><strong>Your macOS version must be macOS 12 Monterey (12.0) or newer.</strong> Supports Apple Silicon &amp; Intel.</p>
-              <div class="code-block">
-                <div class="code-block-bar"><span class="code-block-dot"></span><span class="code-block-dot"></span><span class="code-block-dot"></span><span class="code-block-label">Terminal</span>
-                  <button class="copy-btn" data-copy="curl -fsSL https://raw.githubusercontent.com/finch-devsoft/finch-code/main/mac-dl/install.sh | bash" aria-label="Copy macOS install command"><span>Copy</span></button>
-                </div>
-                <pre class="code-block-pre"><code><span class="prompt">$</span> curl -fsSL https://raw.githubusercontent.com/finch-devsoft/finch-code/main/mac-dl/install.sh | bash</code></pre>
-              </div>
-              <p class="download-fine">Minimum: macOS 12.0+. Recommended: macOS 13+. 4 GB RAM minimum (8 GB+ recommended).</p>
-            </div>
-
-            <div class="download-group">
-              <h3 class="download-subhead">Windows (PowerShell)</h3>
-              <p class="download-note"><strong>Requires Windows 10 (64-bit, version 1809/build 17763) or newer, or Windows 11.</strong> Supports x64 &amp; ARM64.</p>
-              <div class="code-block">
-                <div class="code-block-bar"><span class="code-block-dot"></span><span class="code-block-dot"></span><span class="code-block-dot"></span><span class="code-block-label">PowerShell</span>
-                  <button class="copy-btn" data-copy="irm https://raw.githubusercontent.com/finch-devsoft/finch-code/main/windows-dl/install.ps1 | iex" aria-label="Copy Windows install command"><span>Copy</span></button>
-                </div>
-                <pre class="code-block-pre"><code><span class="prompt">&gt;</span> irm https://raw.githubusercontent.com/finch-devsoft/finch-code/main/windows-dl/install.ps1 | iex</code></pre>
-              </div>
-              <p class="download-fine">Not supported: Windows 7/8/8.1, older Windows 10 builds, or 32-bit Windows. 4 GB RAM minimum (8 GB+ recommended).</p>
-            </div>
-
-            <div class="download-group">
-              <h3 class="download-subhead">Linux</h3>
-              <p class="download-note">Install with one command (auto-detects x64 / ARM64):</p>
-              <div class="code-block">
-                <div class="code-block-bar"><span class="code-block-dot"></span><span class="code-block-dot"></span><span class="code-block-dot"></span><span class="code-block-label">Terminal</span>
-                  <button class="copy-btn" data-copy="curl -fsSL https://raw.githubusercontent.com/finch-devsoft/finch-code/main/linux-dl/install.sh | bash" aria-label="Copy Linux install command"><span>Copy</span></button>
-                </div>
-                <pre class="code-block-pre"><code><span class="prompt">$</span> curl -fsSL https://raw.githubusercontent.com/finch-devsoft/finch-code/main/linux-dl/install.sh | bash</code></pre>
-              </div>
-              <p class="download-fine"><strong>Supported:</strong> Ubuntu/Debian-based distros (Ubuntu 20.04+, Debian 10+, Mint, Pop!_OS, etc.) on x64/ARM64 with glibc 2.28+.</p>
-              <p class="download-fine"><strong>Not supported:</strong> Red Hat-based distros (RHEL, Fedora, CentOS, Rocky, AlmaLinux, Oracle Linux, Amazon Linux).</p>
-            </div>
-
-            <div class="download-group">
-              <h3 class="download-subhead">Raspberry Pi 4/5 (Ubuntu / Raspberry Pi OS, 64-bit) — Lightweight</h3>
-              <p class="download-note">Recommended lightweight installer for Raspberry Pi (ARM64):</p>
-              <div class="code-block">
-                <div class="code-block-bar"><span class="code-block-dot"></span><span class="code-block-dot"></span><span class="code-block-dot"></span><span class="code-block-label">Terminal (Raspberry Pi)</span>
-                  <button class="copy-btn" data-copy="curl -fsSL https://raw.githubusercontent.com/finch-devsoft/finch-code/main/rpi/install.sh | bash" aria-label="Copy Raspberry Pi install command"><span>Copy</span></button>
-                </div>
-                <pre class="code-block-pre"><code><span class="prompt">$</span> curl -fsSL https://raw.githubusercontent.com/finch-devsoft/finch-code/main/rpi/install.sh | bash</code></pre>
-              </div>
-              <p class="download-fine">Requires Raspberry Pi 4/5, 64-bit OS (aarch64), Ubuntu 22.04+ or Raspberry Pi OS/Debian 11+ (64-bit), glibc 2.28+, 4 GB RAM recommended. 32-bit OS not supported. Red Hat-based distros not supported.</p>
-            </div>
-
-            <div class="download-alt">
-              <a class="btn btn-primary btn-small" href="https://github.com/finch-devsoft/finch-code/releases/latest" target="_blank" rel="noopener">Download from Releases</a>
-              <a class="btn btn-ghost btn-small" href="https://github.com/finch-devsoft/finch-code" target="_blank" rel="noopener">View source</a>
-            </div>
-            <p class="download-fine">You can also open projects from terminal with the <code>finch</code> CLI (installed by the Linux/Raspberry Pi/macOS scripts).</p>
-
-            <div class="requirements-block">
-              <h3 class="download-subhead">System requirements (all platforms)</h3>
-              <ul class="requirements-list">
-                <li><strong>macOS:</strong> Your macOS version must be macOS 12 Monterey (12.0) or newer (macOS 13+ recommended). Apple Silicon (M1+) or Intel x64. 4 GB RAM min (8 GB+ recommended). 500 MB+ disk.</li>
-                <li><strong>Windows:</strong> Windows 10 64-bit version 1809 (build 17763) or newer, or Windows 11. x64 or ARM64 only. 32-bit Windows is not supported. 4 GB RAM min (8 GB+ recommended). PowerShell 5.1+ for script install.</li>
-                <li><strong>Linux:</strong> 64-bit x64/ARM64. Ubuntu 20.04+, Debian 10+, or compatible Ubuntu/Debian-based distros (Mint, Pop!_OS, Zorin, elementary). glibc 2.28+. X11/Wayland desktop. 4 GB RAM min. <strong>Red Hat-based distros are not supported</strong> (RHEL, Fedora, CentOS, Rocky, AlmaLinux, Oracle Linux, Amazon Linux).</li>
-                <li><strong>Raspberry Pi 4/5 (lightweight):</strong> 64-bit OS only (aarch64). Ubuntu 22.04+ 64-bit or Raspberry Pi OS/Debian 11+ 64-bit. glibc 2.28+. 4 GB RAM min (8 GB recommended). 32-bit OS not supported. Red Hat-based distros not supported.</li>
+          </li>
+          <li class="nav-item has-mega" data-nav-item>
+            <button class="nav-link " type="button" data-mega-toggle aria-expanded="false">
+              Finch People <span class="nav-mini-badge">Jan</span> <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div class="mega-panel mega-narrow" role="menu" aria-label="Finch People">
+              <ul class="mega-list">
+                <li><a class="mega-link" href="/finch-people.html"><img src="/assets/finch-people-icon-256.png" alt=""><span class="mega-link-text"><strong>Finch People Overview</strong><span>Dedicated product page &amp; preview</span></span></a></li>
+                <li><a class="mega-link" href="/finch-people.html#board-preview"><span class="mega-ico-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><span class="mega-link-text"><strong>Hiring Board Preview</strong><span>Move people between stages</span></span></a></li>
+                <li><a class="mega-link" href="/#finch-people"><span class="mega-ico-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3Z"/><path d="m19 15 .9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9L19 15Z"/></svg></span><span class="mega-link-text"><strong>Homepage Spotlight</strong><span>Coming January announcement</span></span></a></li>
               </ul>
             </div>
-          </div>
-          <div class="download-aside">
-            <div class="aside-card">
-              <div class="aside-card-header">
-                <img src="/assets/logo-mark-square.png" alt="" width="28" height="28">
-                <span>Quick start</span>
-              </div>
-              <ol class="quickstart">
-                <li><span class="qs-num">1</span><span>Install Finch Code for your platform</span></li>
-                <li><span class="qs-num">2</span><span>Open a folder or clone a repo</span></li>
-                <li><span class="qs-num">3</span><span>Connect your AI model in Settings</span></li>
-                <li><span class="qs-num">4</span><span>Press <kbd>Ctrl</kbd>+<kbd>I</kbd> and build</span></li>
-              </ol>
+          </li>
+          <li class="nav-item has-mega" data-nav-item>
+            <button class="nav-link" type="button" data-mega-toggle aria-expanded="false">
+              Features <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div class="mega-panel mega-narrow" style="width:370px" role="menu" aria-label="Features">
+              <ul class="mega-list">
+                <li><a class="mega-link" href="/#ai"><span class="mega-ico-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3Z"/><path d="m19 15 .9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9L19 15Z"/></svg></span><span class="mega-link-text"><strong>Finch AI — Free Local Coding</strong><span>Ollama qwen2.5-coder:0.5b, Auto Fix &amp; chat</span></span></a></li>
+                <li><a class="mega-link" href="/#sync"><span class="mega-ico-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-15.5 6.3L3 16"/><path d="M3 21v-5h5"/><path d="M3 12a9 9 0 0 1 15.5-6.3L21 8"/><path d="M21 3v5h-5"/></svg></span><span class="mega-link-text"><strong>Cross-IDE Live Folders</strong><span>Synced edits &amp; view-only files across IDEs</span></span></a></li>
+                <li><a class="mega-link" href="/#docker"><span class="mega-ico-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg></span><span class="mega-link-text"><strong>Docker Built In</strong><span>Containers, Compose, dev containers, docker.sh</span></span></a></li>
+                <li><a class="mega-link" href="/#github"><span class="mega-ico-box"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.7 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.81 1.18 1.84 1.18 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg></span><span class="mega-link-text"><strong>Real GitHub OAuth</strong><span>Remote repos, edits, commits &amp; branches</span></span></a></li>
+                <li><a class="mega-link" href="/#requirements"><span class="mega-ico-box"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10Z"/><path d="m9 12 2 2 4-4"/></svg></span><span class="mega-link-text"><strong>System Requirements</strong><span>RAM checker, OS support, Pi recommendations</span></span></a></li>
+              </ul>
             </div>
-            <p class="aside-note">Free for personal, educational, and commercial use. See the <a href="https://github.com/finch-devsoft/finch-code/blob/main/LICENSE.md" target="_blank" rel="noopener">FCL license</a>.</p>
+          </li>
+          <li class="nav-item"><a class="nav-link" href="/#upgrades">Upgrades</a></li>
+          <li class="nav-item"><a class="nav-link" href="/#requirements">Requirements</a></li>
+          <li class="nav-item"><a class="nav-link" href="/#faq">FAQ</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="search-trigger" type="button" data-open-palette aria-label="Search IDEs and pages">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="search-label">Search</span><span class="kbd" id="kbd-hint">⌘K</span>
+        </button>
+        <button class="icon-btn" type="button" data-toggle-theme aria-label="Toggle color theme" title="Toggle light / dark theme"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+        <a class="icon-btn hide-mobile" href="https://github.com/finch-devsoft" target="_blank" rel="noopener" aria-label="Finch on GitHub" title="Finch on GitHub"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.7 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.81 1.18 1.84 1.18 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg></a>
+        <button class="btn btn-primary btn-sm hide-mobile" type="button" data-open-download-center><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg><span>Download</span></button>
+        <button class="icon-btn mobile-toggle" id="mobile-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      </div>
+    </div>
+    <div class="scroll-progress" id="scroll-progress"></div>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer">
+    <div class="mobile-nav-group">
+      <a href="/finch-people.html" style="color:#818cf8">Finch People · Coming January</a>
+    </div>
+    <div class="mobile-nav-group" data-mobile-group>
+      <button type="button" aria-expanded="false">All IDEs <span>+</span></button>
+      <div class="mobile-sub-list" id="mobile-ide-list"></div>
+    </div>
+    <div class="mobile-nav-group">
+      <a href="/#ai">Finch AI (Free Local)</a>
+      <div class="mobile-sub-list" style="display:flex">
+        <a href="/#sync">Cross-IDE Live Folders</a>
+        <a href="/#docker">Docker &amp; docker.sh</a>
+        <a href="/#github">GitHub OAuth &amp; Remote Editing</a>
+        <a href="/#upgrades">Install, APT &amp; Homebrew Upgrades</a>
+        <a href="/#requirements">System Requirements</a>
+        <a href="/#faq">FAQ</a>
+      </div>
+    </div>
+    <div style="display:grid;gap:10px;margin-top:24px">
+      <button class="btn btn-primary" type="button" data-open-download-center><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg> Download a Finch IDE</button>
+      <button class="btn btn-secondary" type="button" data-open-palette><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg> Search everything (Ctrl/⌘K)</button>
+    </div>
+  </div><main id="main">
+  <!-- ================= HERO ================= -->
+  <section class="hero" id="top">
+    <div class="hero-bg-fallback" id="hero-webgl-fallback"></div>
+    <canvas class="webgl-canvas" id="hero-webgl" aria-hidden="true"></canvas>
+    <div class="hero-grid-overlay"></div>
+    <div class="container">
+      <div class="hero-layout">
+        <div>
+          <div class="hero-badges">
+            <span class="pill pill-accent pill-dot">The Finch IDE Family · v1.1.0</span>
+            <span class="pill">12 IDEs · One ecosystem</span>
+          </div>
+          <h1>Every language has its IDE.<br><span class="grad-text">They all speak Finch.</span></h1>
+          <p class="lead">Everything Finch lives here. Eleven focused IDEs plus flagship <strong>Finch Code IDE — ALL</strong>, built the JetBrains way: dedicated tools per ecosystem, a familiar VS Code-like flow, free local AI, built-in Docker, and real GitHub editing.</p>
+          <div class="hero-ctas">
+            <button class="btn btn-primary" type="button" data-open-download-center>
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+              Download for <span id="hero-os-name">your OS</span>
+            </button>
+            <a class="btn btn-secondary" href="#family">Explore all 12 IDEs</a>
+            <a class="btn btn-ghost" href="/finch-people.html" style="border-color:rgba(99,102,241,0.4);color:#a5b4fc">Finch People · Jan</a>
+          </div>
+          <div class="hero-meta">
+            <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg> macOS 12.0 Monterey+</span>
+            <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg> Windows 10 (1809+) / 11</span>
+            <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg> Linux &amp; Raspberry Pi 4/5</span>
+          </div>
+        </div>
+
+        <div class="hero-visual" id="hero-visual">
+          <div class="floating-chip chip-pos-1">
+            <img src="/assets/finch-people-icon-256.png" alt="">
+            <div>Finch People<small>Coming January</small></div>
+          </div>
+          <div class="floating-chip chip-pos-3">
+            <img src="/assets/ides/finch-pyde/icon-128.png" alt="">
+            <div>Free Local AI<small>qwen2.5-coder:0.5b · $0</small></div>
+          </div>
+          <div class="ide-mockup" id="ide-mockup">
+            <div class="mock-titlebar">
+              <span class="traffic"><i></i><i></i><i></i></span>
+              <span id="mock-window-title">Finch Code IDE — ~/Projects/acme-app</span>
+              <select class="mock-ide-select" id="mock-ide-select" aria-label="Preview IDE in mockup">
+                <option value="finch-code">Finch Code IDE — ALL</option>
+                <option value="finch-script">Finch Script</option>
+                <option value="finch-pyde">Finch Pyde</option>
+                <option value="finch-rustygo">Finch Rustygo</option>
+                <option value="finch-webby">Finch Webby</option>
+                <option value="finch-docker">Finch Docker Support IDE</option>
+              </select>
+            </div>
+            <div class="mock-body">
+              <div class="mock-sidebar">
+                <div class="mock-side-title">Shared Folder</div>
+                <div id="mock-file-list"></div>
+              </div>
+              <div class="mock-editor">
+                <div class="mock-tabbar">
+                  <span id="mock-tab-name">app.ts</span>
+                  <span class="lang-tag" id="mock-lang-tag">Editable · Synced</span>
+                </div>
+                <pre class="mock-code" id="mock-code"></pre>
+                <div class="mock-ai-banner" id="mock-ai-banner">
+                  <span id="mock-ai-msg">Finch AI spotted a syntax error on line 3.</span>
+                  <button class="btn btn-primary btn-xs" type="button" id="mock-ai-btn">Auto Fix</button>
+                </div>
+                <div class="mock-statusbar">
+                  <span id="mock-branch-label">⎇ main · GitHub OAuth connected</span>
+                  <span id="mock-sync-label">Live sync ON</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="floating-chip chip-pos-2">
+            <img src="/assets/ides/finch-docker/icon-128.png" alt="">
+            <div>Docker Ready<small>Containers &amp; docker.sh</small></div>
           </div>
         </div>
       </div>
-    </section>
 
-    <!-- FINAL CTA -->
-    <section class="section final-cta">
-      <div class="container final-cta-inner">
-        <img src="/assets/logo-mark-square.png" alt="" class="final-cta-logo" width="72" height="72">
-        <h2 class="final-cta-title">Build something great.</h2>
-        <p class="final-cta-lead">A modern IDE that gets out of your way and helps when you need it. Free forever.</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="#download">Download Finch Code</a>
-          <a class="btn btn-secondary" href="https://github.com/finch-devsoft/finch-code" target="_blank" rel="noopener">Star on GitHub</a>
+      <div class="hero-stats reveal">
+        <div>
+          <div class="stat-num"><span data-count="12">12</span></div>
+          <div class="stat-label">IDEs in one family — 11 focused + flagship ALL</div>
+        </div>
+        <div>
+          <div class="stat-num">Free</div>
+          <div class="stat-label">Local AI with Ollama <code style="font-size:0.85em">qwen2.5-coder:0.5b</code></div>
+        </div>
+        <div>
+          <div class="stat-num">Live</div>
+          <div class="stat-label">Folder sync &amp; view-only handoff across IDEs</div>
+        </div>
+        <div>
+          <div class="stat-num">Jan</div>
+          <div class="stat-label"><a href="/finch-people.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Finch People arrives in January →</a></div>
         </div>
       </div>
-    </section>
-  </main>
+    </div>
+  </section>
 
-  <!-- FOOTER -->
+  <!-- Icon marquee -->
+  <div class="marquee-band" aria-label="Finch IDE family quick links">
+    <div class="marquee-track" id="marquee-track"></div>
+  </div>
+
+  <!-- ================= FINCH PEOPLE SPOTLIGHT ================= -->
+  <section class="section people-band" id="finch-people">
+    <div class="container">
+      <div class="people-hero-grid">
+        <div class="reveal">
+          <div class="people-brand-lockup">
+            <img src="/assets/finch-people-icon.png" alt="Finch People icon">
+            <div>
+              <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">
+                <span class="pill pill-people pill-dot">Coming January</span>
+                <span class="pill">New from Finch Developer Software</span>
+              </div>
+              <div style="font-size:0.88rem;color:var(--muted);margin-top:6px;font-weight:600">A brand-new Finch tool · Preview</div>
+            </div>
+          </div>
+          <h2>Meet <span class="grad-people">Finch People.</span><br>Your team, all in one place.</h2>
+          <p class="lead" style="margin-top:20px">We will release a new tool soon — <strong>Finch People</strong>: keep track of your developers, who you hired, who you didn't, and a bunch more. <strong>Coming January.</strong></p>
+          <ul class="people-feature-list">
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Who you hired, who you didn't:</strong> every candidate and developer with a clear status and history.</span></li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Your whole roster:</strong> roles, stacks, teams, and interview stages organized in one place.</span></li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M20 6 9 17l-5-5"/></svg><span><strong>And a bunch more:</strong> built by the Finch IDE team to pair naturally with how you build software.</span></li>
+          </ul>
+          <div style="display:flex;flex-wrap:wrap;gap:12px">
+            <a class="btn btn-people" href="/finch-people.html">Explore Finch People</a>
+            <button class="btn btn-ghost" type="button" data-ics-reminder>Add January reminder (.ics)</button>
+          </div>
+        </div>
+
+        <div class="reveal reveal-delay-1">
+          <div class="pipeline-card">
+            <div class="pipeline-top">
+              <div style="display:flex;align-items:center;gap:10px">
+                <img src="/assets/finch-people-icon-256.png" alt="" style="width:28px;height:28px;border-radius:7px">
+                <strong style="font-size:0.95rem">Finch People</strong>
+                <span class="pill pill-people" style="font-size:0.66rem">Interactive preview</span>
+              </div>
+              <span style="font-size:0.76rem;color:#8fa0b8">Click a status pill to move a person</span>
+            </div>
+            <div class="pipeline-tabs" id="people-tabs" role="tablist" aria-label="Filter people by status">
+              <button class="ptab active" type="button" data-people-filter="all">All</button>
+              <button class="ptab" type="button" data-people-filter="hired">Hired</button>
+              <button class="ptab" type="button" data-people-filter="interviewing">Interviewing</button>
+              <button class="ptab" type="button" data-people-filter="offer">Offer</button>
+              <button class="ptab" type="button" data-people-filter="not_hired">Not hired</button>
+            </div>
+            <div class="pipeline-toolbar">
+              <input type="search" id="people-search" placeholder="Search name, role, or language…" aria-label="Search sample people">
+            </div>
+            <div class="pipeline-list" id="people-list"></div>
+            <div class="pipeline-stats">
+              <span><strong id="pc-hired">0</strong>Hired</span>
+              <span><strong id="pc-offer">0</strong>Offers</span>
+              <span><strong id="pc-interviewing">0</strong>Interviewing</span>
+              <span><strong id="pc-not_hired">0</strong>Not hired</span>
+            </div>
+          </div>
+          <p class="pipeline-footnote">Sample data shown for preview. Finch People launches <strong>January</strong>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= IDE FAMILY ================= -->
+  <section class="section" id="family">
+    <div class="container">
+      <div class="section-head-row">
+        <div class="section-head" style="margin-bottom:0">
+          <div class="eyebrow">The Finch IDE Family</div>
+          <h2>Dedicated tools. One flagship.<br><span class="grad-text">The JetBrains approach.</span></h2>
+          <p class="lead">We take a JetBrains approach to coding: dedicated, language-focused IDEs for specific ecosystems plus one all-language flagship IDE — Finch Code IDE — ALL. We regularly update our IDEs and make new ones. Every IDE shares a familiar VS Code-like experience, built-in terminal, fun UI, and the <code>finch</code> CLI.</p>
+        </div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap">
+          <button class="btn btn-secondary btn-sm" type="button" data-open-download-center>Download Center</button>
+          <a class="btn btn-ghost btn-sm" href="#upgrades">Install &amp; upgrade docs</a>
+        </div>
+      </div>
+
+      <div class="family-controls">
+        <div class="filter-pills" id="family-filters" role="group" aria-label="Filter IDEs by category">
+          <button class="filter-pill active" type="button" data-family-filter="all">All 12</button>
+          <button class="filter-pill" type="button" data-family-filter="flagship">Flagship ALL</button>
+          <button class="filter-pill" type="button" data-family-filter="web">Web &amp; JS</button>
+          <button class="filter-pill" type="button" data-family-filter="python">Python</button>
+          <button class="filter-pill" type="button" data-family-filter="systems">Systems (Rust/Go/C++)</button>
+          <button class="filter-pill" type="button" data-family-filter="jvm">JVM</button>
+          <button class="filter-pill" type="button" data-family-filter="data">Data &amp; SQL</button>
+          <button class="filter-pill" type="button" data-family-filter="devops">DevOps &amp; Docker</button>
+        </div>
+        <div class="family-search">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input type="search" id="family-search-input" placeholder="Filter by language or IDE…" aria-label="Filter IDEs">
+        </div>
+      </div>
+
+      <div id="flagship-slot" style="margin-bottom:22px"></div>
+      <div class="ide-grid" id="ide-grid"></div>
+      <div id="family-empty" class="hidden" style="text-align:center;padding:40px;color:var(--muted);border:1px dashed var(--border-strong);border-radius:14px">
+        No IDE matches that filter. Try another language — or grab <a href="#ide-finch-code" style="color:var(--accent)">Finch Code IDE — ALL</a>, which handles everything.
+      </div>
+      <p style="margin-top:16px;font-size:0.85rem;color:var(--muted)" id="family-count"></p>
+
+      <div class="cross-ide-band reveal" id="sync">
+        <div class="mini-feature">
+          <div class="mini-feature-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 0 1-15.5 6.3L3 16"/><path d="M3 21v-5h5"/><path d="M3 12a9 9 0 0 1 15.5-6.3L21 8"/><path d="M21 3v5h-5"/></svg></div>
+          <h4>Shared folders stay live-synced</h4>
+          <p>Open the same project in Finch Pyde and Finch Script side by side. File changes on disk are watched and reloaded live across every Finch IDE sharing that folder.</p>
+        </div>
+        <div class="mini-feature">
+          <div class="mini-feature-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
+          <h4>View-only for other languages</h4>
+          <p>Each specialized IDE edits its own languages. Open a Python file in Finch Webby and it opens view-only (read-only) so you can inspect without accidental edits — still synced live.</p>
+        </div>
+        <div class="mini-feature">
+          <div class="mini-feature-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></div>
+          <h4>“Open in matching IDE” handoff</h4>
+          <p>One click on a read-only file launches the matching Finch IDE on that file (macOS <code>open -a</code>, Windows LocalAppData executables, Linux PATH or <code>/opt</code>), while Finch Code IDE — ALL edits everything natively.</p>
+        </div>
+      </div>
+
+      <!-- Brand kits strip -->
+      <div class="card card-pad reveal" style="margin-top:28px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap" id="brandkits">
+        <div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap">
+          <div style="display:flex">
+            <img src="/assets/ides/finch-code/icon-128.png" alt="" style="width:38px;height:38px;border-radius:10px;border:2px solid var(--surface)">
+            <img src="/assets/ides/finch-pyde/icon-128.png" alt="" style="width:38px;height:38px;border-radius:10px;border:2px solid var(--surface);margin-left:-10px">
+            <img src="/assets/ides/finch-rustygo/icon-128.png" alt="" style="width:38px;height:38px;border-radius:10px;border:2px solid var(--surface);margin-left:-10px">
+            <img src="/assets/ides/finch-cup-of-java/icon-128.png" alt="" style="width:38px;height:38px;border-radius:10px;border:2px solid var(--surface);margin-left:-10px">
+            <img src="/assets/ides/finch-docker/icon-128.png" alt="" style="width:38px;height:38px;border-radius:10px;border:2px solid var(--surface);margin-left:-10px">
+          </div>
+          <div>
+            <h3 style="font-size:1.1rem">Every IDE ships with a complete Brand Kit</h3>
+            <p style="color:var(--muted);font-size:0.88rem">Icons (PNG, SVG), wordmark logos, brand cards, color tokens, and usage guidelines. Bundled with releases too.</p>
+          </div>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;max-width:640px" id="brandkit-links"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FINCH AI ================= -->
+  <section class="section" id="ai" style="background:var(--bg-soft);border-top:1px solid var(--border);border-bottom:1px solid var(--border)">
+    <div class="container">
+      <div class="split">
+        <div class="reveal">
+          <div class="eyebrow">Finch AI · Free Local Intelligence</div>
+          <h2>Free AI for you.<br><span class="grad-text">Free AI for your users.</span></h2>
+          <p class="lead" style="margin-top:18px">Every Finch IDE comes with Ollama + <code>qwen2.5-coder:0.5b</code> built in — completely free, running locally on your machine, with zero API bills and zero data leaving your laptop unless you choose.</p>
+          <ul class="feature-check-list">
+            <li><span class="check-ico">✓</span><span><strong>Auto syntax fix, AI chat, and coding help</strong> powered by Qwen 2.5 Coder 0.5B locally through Ollama.</span></li>
+            <li><span class="check-ico">✓</span><span><strong>Download the model once, use it in all 12 IDEs.</strong> Runtime and models are shared in <code>~/.finch-ai</code>, and any running Ollama server on port 11434 is reused automatically.</span></li>
+            <li><span class="check-ico">✓</span><span><strong>Managed setup, no sudo gymnastics.</strong> Finch auto-provisions a pinned Ollama binary using partial archive downloads into <code>~/.finch-ai</code> (or installs alongside your existing Ollama).</span></li>
+            <li><span class="check-ico">✓</span><span><strong>Bring your own API keys when you want frontier models:</strong> OpenAI-compatible endpoints, Anthropic, Google Gemini, and OpenRouter — encrypted with your OS keychain and shared across IDEs.</span></li>
+          </ul>
+          <a class="btn btn-primary" href="#family">Get an IDE with Finch AI</a>
+        </div>
+        <div class="reveal reveal-delay-1">
+          <div class="code-window">
+            <div class="code-window-bar">
+              <span>Finch AI · Local Ollama &amp; providers</span>
+              <button class="copy-btn" type="button" data-copy-target="#ai-pre-local">Copy</button>
+            </div>
+            <div style="padding:14px 16px 0">
+              <div class="tab-bar" data-tab-group="ai">
+                <button class="tab-btn active" type="button" data-tab-target="ai-pre-local">Local &amp; Free</button>
+                <button class="tab-btn" type="button" data-tab-target="ai-pre-providers">API Keys</button>
+                <button class="tab-btn" type="button" data-tab-target="ai-pre-share">Shared Setup</button>
+              </div>
+            </div>
+            <pre id="ai-pre-local" class="ai-tab-panel"># Model bundled with every Finch IDE's AI setup:
+$ ollama run qwen2.5-coder:0.5b
+<span class="cm"># Pulls automatically on first Finch AI launch (or reuse running Ollama)</span>
+
+<span class="cm"># What you get for $0, offline-capable:</span>
+  • Auto Fix  — one-click syntax fixes right in the editor banner
+  • Chat      — ask questions about your open file &amp; project
+  • Coding    — generate, explain, and refactor functions
+
+<span class="cm"># Verified live: /api/chat on 127.0.0.1:11434 responds with</span>
+<span class="cm"># model qwen2.5-coder:0.5b, modelInstalled: true</span></pre>
+            <pre id="ai-pre-providers" class="ai-tab-panel hidden"># Optional external providers (add keys inside any Finch IDE → AI Settings):
+OpenAI-compatible  https://api.openai.com/v1   (or any compatible base URL)
+Anthropic          Claude models via API key
+Google Gemini      Gemini models via API key
+OpenRouter         One key, hundreds of models
+
+# Keys are:
+#   - encrypted with Electron safeStorage (OS keychain)
+#   - stored in ~/.finch/api-keys.json (chmod 600)
+#   - NEVER written to localStorage or plain settings
+#   - shared across all 12 Finch IDEs automatically</pre>
+            <pre id="ai-pre-share" class="ai-tab-panel hidden">~/.finch-ai/
+  ├── ollama/        # shared Ollama binary (pinned v0.11.0)
+  └── models/        # shared model store — download once, all IDEs benefit
+
+~/.finch/
+  ├── api-keys.json  # shared encrypted API keys across the family
+  └── github-*       # shared GitHub OAuth tokens across the family
+
+<span class="cm"># Stop closing one IDE doesn't kill your system Ollama —</span>
+<span class="cm"># Finch only stops a server process it started itself.</span></pre>
+          </div>
+          <div class="kv-grid">
+            <div class="kv-card">
+              <h4>Model</h4>
+              <p><code>qwen2.5-coder:0.5b</code> · tiny, fast, free</p>
+            </div>
+            <div class="kv-card">
+              <h4>Runs on</h4>
+              <p>CPU-friendly local inference via Ollama</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= DOCKER ================= -->
+  <section class="section" id="docker">
+    <div class="container">
+      <div class="split reverse">
+        <div class="split-media reveal">
+          <div class="code-window">
+            <div class="code-window-bar">
+              <span id="docker-code-title">docker.sh — cross-platform Docker setup</span>
+              <button class="copy-btn" type="button" data-copy-active-tab="docker">Copy</button>
+            </div>
+            <div style="padding:14px 16px 0">
+              <div class="tab-bar" data-tab-group="docker">
+                <button class="tab-btn active" type="button" data-tab-target="docker-pre-sh">docker.sh (mac/Linux)</button>
+                <button class="tab-btn" type="button" data-tab-target="docker-pre-ps">Windows PowerShell</button>
+                <button class="tab-btn" type="button" data-tab-target="docker-pre-run">Run IDEs in Docker</button>
+              </div>
+            </div>
+            <pre id="docker-pre-sh" class="docker-tab-panel"># Install Docker Engine/Desktop + Compose + finch-docker helper on any platform:
+curl -fsSL https://finchcode.surge.sh/docker.sh | bash
+
+# Non-interactive + verify hello-world:
+curl -fsSL https://finchcode.surge.sh/docker.sh | bash -s -- --yes --verify
+
+# Check Docker status only (no changes):
+curl -fsSL https://finchcode.surge.sh/docker.sh | bash -s -- --check</pre>
+            <pre id="docker-pre-ps" class="docker-tab-panel hidden"># Windows 10 1809+ / Windows 11 (PowerShell):
+irm https://raw.githubusercontent.com/finch-devsoft/finch-code/main/windows-dl/docker.ps1 | iex
+
+# Or install the Finch Docker Support IDE directly:
+sudo apt install finch-docker-ide   <span class="cm"># Linux (APT package name)</span>
+brew install --cask finch-docker    <span class="cm"># macOS cask token</span></pre>
+            <pre id="docker-pre-run" class="docker-tab-panel hidden"># Use the finch CLI + finch-docker helper to run IDE workspaces in containers
+# with live-mounted shared folders:
+finch docker --help
+finch docker run --product finch-pyde /path/to/project
+
+<span class="cm"># Or use Docker inside the IDE: containers, images, Compose,</span>
+<span class="cm"># logs, exec into a container, and remote dev workflows —</span>
+<span class="cm"># built into the Docker panel and Finch Docker Support IDE.</span></pre>
+          </div>
+          <div style="display:flex;gap:10px;margin-top:14px;flex-wrap:wrap">
+            <a class="btn btn-secondary btn-sm" href="/docker.sh" download>Download docker.sh</a>
+            <a class="btn btn-ghost btn-sm" href="/downloads/finch-docker.sh" download>Download finch-docker helper</a>
+            <button class="btn btn-ghost btn-sm" type="button" data-download-slug="finch-docker" data-os="linux">Get Docker Support IDE</button>
+          </div>
+        </div>
+        <div class="reveal reveal-delay-1">
+          <div class="eyebrow">Docker · Built In &amp; Beyond</div>
+          <h2>Containers in your IDE.<br><span class="grad-text">Or your IDE in a container.</span></h2>
+          <p class="lead" style="margin-top:18px">Two ways to love Docker with Finch: use Docker <em>with</em> your IDEs, or run your Finch IDE workspaces <em>inside</em> Docker.</p>
+          <ul class="feature-check-list">
+            <li><span class="check-ico">✓</span><span><strong>Built-in Docker support</strong> in the family and a dedicated <strong>Finch Docker Support IDE</strong> for Dockerfiles, Compose files, container lifecycle, and remote dev containers.</span></li>
+            <li><span class="check-ico">✓</span><span><strong><code>docker.sh</code> works on any platform</strong> — Debian/Ubuntu/Arch on Linux, macOS (Homebrew), and Windows via WSL/Git Bash or PowerShell <code>docker.ps1</code>.</span></li>
+            <li><span class="check-ico">✓</span><span><strong>Run IDEs in Docker</strong> with mounted live folders so a containerized workspace stays in sync with your desktop IDEs.</span></li>
+            <li><span class="check-ico">✓</span><span><strong>Live task output inside the IDE:</strong> build, run, stop, and exec into containers with streaming task logs.</span></li>
+          </ul>
+          <p style="font-size:0.84rem;color:var(--muted)">Note: Finch IDEs themselves do not support Red Hat-based distros (RHEL, Fedora, CentOS, Rocky, Alma). <code>docker.sh</code> can still install Docker on Red Hat-based systems to run containers, with a clear warning.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= GITHUB OAUTH ================= -->
+  <section class="section" id="github" style="background:var(--bg-soft);border-top:1px solid var(--border);border-bottom:1px solid var(--border)">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow">GitHub OAuth · View &amp; Edit Repositories</div>
+        <h2>Real GitHub OAuth.<br><span class="grad-text">Not just a login launcher.</span></h2>
+        <p class="lead">Sign in once with GitHub inside any Finch IDE. Browse your repositories, open remote files in a real nested tree, edit them, and commit straight back to GitHub — plus create branches and clone.</p>
+      </div>
+
+      <div class="gh-compare">
+        <div class="gh-box reveal">
+          <span class="pill">Before · The old way</span>
+          <h3>“GitHub login” that only ran <code>gh auth login</code></h3>
+          <p style="color:var(--text-2);font-size:0.94rem">Previously, clicking GitHub sign-in simply launched the GitHub CLI (<code>gh auth login</code>) in a terminal so your local git could authenticate pushes.</p>
+          <ul style="margin:16px 0 0;padding-left:20px;color:var(--muted);font-size:0.88rem;display:grid;gap:8px">
+            <li>Required GitHub CLI installed and configured outside the IDE</li>
+            <li>No repository or organization browser inside Finch</li>
+            <li>Could not browse or edit GitHub files without cloning locally first</li>
+            <li>No direct commit-from-editor or remote branch creation</li>
+          </ul>
+        </div>
+        <div class="gh-box new reveal reveal-delay-1">
+          <span class="pill pill-green pill-dot">Now · Built into every Finch IDE</span>
+          <h3>OAuth Device Flow + full GitHub API editing</h3>
+          <p style="color:var(--text-2);font-size:0.94rem">Finch now runs real GitHub OAuth (Device Flow with one-time user code, plus browser flow and Personal Access Token sign-in) and talks directly to the GitHub API.</p>
+          <ul class="feature-check-list" style="margin:16px 0 0;gap:10px">
+            <li style="font-size:0.89rem"><span class="check-ico">✓</span><span>Browse personal &amp; organization repos, branches, and full nested file trees</span></li>
+            <li style="font-size:0.89rem"><span class="check-ico">✓</span><span>Open remote files in the editor and press <strong>Ctrl+S / Cmd+S</strong> to commit directly via GitHub’s Contents API</span></li>
+            <li style="font-size:0.89rem"><span class="check-ico">✓</span><span>Create branches and clone with token-authenticated headers (token never written into <code>.git/config</code> remote URLs)</span></li>
+            <li style="font-size:0.89rem"><span class="check-ico">✓</span><span>Tokens encrypted with OS keychain and shared across all Finch IDEs in <code>~/.finch</code></span></li>
+          </ul>
+        </div>
+      </div>
+      <p style="margin-top:18px;color:var(--muted);font-size:0.86rem" class="reveal">Note: when you run <code>git push</code> yourself in the integrated terminal on a locally cloned repository, git still uses your own git credential helper (for example, <code>gh auth login</code> or SSH keys). Remote editing via Finch’s GitHub panel uses your OAuth token directly.</p>
+    </div>
+  </section>
+
+  <!-- ================= INSTALL & UPGRADES ================= -->
+  <section class="section" id="upgrades">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow">Download · Install · Upgrade</div>
+        <h2>Install in one command.<br><span class="grad-text">Upgrade with your system.</span></h2>
+        <p class="lead">Get any of the 12 IDEs from our APT repository, our Homebrew tap, native installers, or direct release downloads. Choose a product to see tailored commands and files for your OS.</p>
+      </div>
+
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin-bottom:22px">
+        <div class="tab-bar on-surface" data-tab-group="upgrades" style="margin-bottom:0">
+          <button class="tab-btn active" type="button" data-tab-target="upg-panel-linux">Linux (APT)</button>
+          <button class="tab-btn" type="button" data-tab-target="upg-panel-macos">macOS (Homebrew)</button>
+          <button class="tab-btn" type="button" data-tab-target="upg-panel-windows">Windows</button>
+          <button class="tab-btn" type="button" data-tab-target="upg-panel-rpi">Raspberry Pi</button>
+        </div>
+        <button class="btn btn-primary btn-sm" type="button" data-open-download-center>Pick an IDE &amp; version →</button>
+      </div>
+
+      <div id="upg-panel-linux" class="upg-tab-panel upgrade-grid">
+        <div class="upgrade-card">
+          <div class="upgrade-card-head">
+            <h3>APT Repository (Debian / Ubuntu / Arch via .deb / direct)</h3>
+            <span class="pill pill-green">Recommended</span>
+          </div>
+          <p style="color:var(--muted);font-size:0.9rem">Set up once with our official script, then install any Finch IDE. Upgrades arrive through your normal system upgrades.</p>
+          <div class="cmd-block" data-cmd="curl -fsSL https://finch-devsoft.github.io/finch-apt/setup.sh | sudo bash">curl -fsSL https://finch-devsoft.github.io/finch-apt/setup.sh | sudo bash</div>
+          <div class="cmd-block" data-cmd="sudo apt install finch-code">sudo apt install finch-code</div>
+          <div>
+            <div style="font-size:0.8rem;font-weight:700;color:var(--text-2);margin-bottom:6px;text-transform:uppercase;letter-spacing:0.06em">Upgrade (after APT repo setup)</div>
+            <div class="cmd-block" data-cmd="sudo apt update && sudo apt upgrade">sudo apt update &amp;&amp; sudo apt upgrade</div>
+          </div>
+          <p style="font-size:0.83rem;color:var(--muted)">Package names match slugs except Docker Support IDE, whose APT package is <code>finch-docker-ide</code> (so the <code>finch-docker</code> CLI helper name stays free). Run <code>sudo apt install finch-pyde</code>, etc. for other IDEs. Arch users can use our direct <code>.tar.gz</code> or <code>AppImage</code> builds with <code>linux-dl/install.sh</code>.</p>
+        </div>
+        <div class="upgrade-card">
+          <div class="upgrade-card-head">
+            <h3>Direct Linux Installers &amp; Archives</h3>
+            <span class="pill">.deb · .tar.gz · AppImage</span>
+          </div>
+          <p style="color:var(--muted);font-size:0.9rem">One-line installer per product (supports x64 and ARM64) or download standalone archives from Releases.</p>
+          <div class="cmd-block" data-cmd="curl -fsSL https://raw.githubusercontent.com/finch-devsoft/finch-code/main/linux-dl/install.sh | bash -s -- finch-pyde">curl -fsSL https://raw.githubusercontent.com/finch-devsoft/finch-code/main/linux-dl/install.sh | bash -s -- finch-pyde</div>
+          <div class="cmd-block" data-cmd="curl -fsSL https://finchcode.surge.sh/docker.sh | bash">curl -fsSL https://finchcode.surge.sh/docker.sh | bash</div>
+          <div style="font-size:0.88rem;color:var(--text-2);background:var(--surface-2);border:1px solid var(--border);border-radius:10px;padding:12px 14px">
+            <strong style="color:#fda4af">Red Hat-based distros are NOT supported.</strong> RHEL, Fedora, CentOS, Rocky Linux, and AlmaLinux are explicitly unsupported and blocked by the Linux installer. Use Debian, Ubuntu, Arch, or compatible non-Red Hat distributions.
+          </div>
+        </div>
+      </div>
+
+      <div id="upg-panel-macos" class="upg-tab-panel upgrade-grid hidden">
+        <div class="upgrade-card">
+          <div class="upgrade-card-head">
+            <h3>Homebrew Tap (macOS 12.0 Monterey+)</h3>
+            <span class="pill pill-green">Recommended</span>
+          </div>
+          <p style="color:var(--muted);font-size:0.9rem">All 12 IDEs are published as Homebrew casks in <code>finch-devsoft/homebrew-finch</code> for Apple Silicon and Intel Macs running <strong>macOS 12.0 Monterey or newer</strong>.</p>
+          <div class="cmd-block" data-cmd="brew tap finch-devsoft/finch && brew install --cask finch-code">brew tap finch-devsoft/finch &amp;&amp; brew install --cask finch-code</div>
+          <div>
+            <div style="font-size:0.8rem;font-weight:700;color:var(--text-2);margin-bottom:6px;text-transform:uppercase;letter-spacing:0.06em">Upgrade via Homebrew</div>
+            <div class="cmd-block" data-cmd="brew update && brew upgrade">brew update &amp;&amp; brew upgrade</div>
+            <p style="font-size:0.8rem;color:var(--muted);margin-top:8px">Or upgrade one IDE specifically: <code>brew upgrade --cask finch-code</code>.</p>
+          </div>
+        </div>
+        <div class="upgrade-card">
+          <div class="upgrade-card-head">
+            <h3>DMG &amp; ZIP Downloads</h3>
+            <span class="pill">Apple Silicon · Intel</span>
+          </div>
+          <p style="color:var(--muted);font-size:0.9rem">Prefer manual installs? Grab the DMG (or ZIP) for Apple Silicon (arm64) or Intel (x64), or run the macOS installer script.</p>
+          <div class="cmd-block" data-cmd="curl -fsSL https://raw.githubusercontent.com/finch-devsoft/finch-code/main/mac-dl/install.sh | bash -s -- finch-code">curl -fsSL https://raw.githubusercontent.com/finch-devsoft/finch-code/main/mac-dl/install.sh | bash -s -- finch-code</div>
+          <p style="font-size:0.83rem;color:var(--muted)">App bundles are named cleanly: <code>Finch Code.app</code> for the flagship, and <code>Finch Pyde.app</code>, <code>Finch Docker Support IDE.app</code>, etc. for specialized IDEs. Requires macOS 12.0 Monterey or later.</p>
+        </div>
+      </div>
+
+      <div id="upg-panel-windows" class="upg-tab-panel upgrade-grid hidden">
+        <div class="upgrade-card">
+          <div class="upgrade-card-head">
+            <h3>PowerShell Installer (x64 &amp; ARM64)</h3>
+            <span class="pill pill-green">Recommended</span>
+          </div>
+          <p style="color:var(--muted);font-size:0.9rem">Requires <strong>Windows 10 64-bit version 1809 (build 17763) or later, or Windows 11</strong> on x64 or ARM64.</p>
+          <div class="cmd-block" data-cmd="& ([scriptblock]::Create((irm https://raw.githubusercontent.com/finch-devsoft/finch-code/main/windows-dl/install.ps1))) -Product finch-code">&amp; ([scriptblock]::Create((irm https://raw.githubusercontent.com/finch-devsoft/finch-code/main/windows-dl/install.ps1))) -Product finch-code</div>
+          <p style="font-size:0.83rem;color:var(--muted)">Change <code>-Product</code> to <code>finch-pyde</code>, <code>finch-rustygo</code>, or any of the 12 slugs. Installers download native NSIS <code>.exe</code> setup packages with Start Menu shortcuts.</p>
+        </div>
+        <div class="upgrade-card">
+          <div class="upgrade-card-head">
+            <h3>NSIS Setup (.exe) &amp; Portable ZIP</h3>
+            <span class="pill">In-app upgrades too</span>
+          </div>
+          <p style="color:var(--muted);font-size:0.9rem">Every Windows release ships an interactive installer (<code>&lt;slug&gt;-1.1.0-win-x64.exe</code>) and a portable <code>.zip</code>.</p>
+          <p style="font-size:0.88rem;color:var(--text-2)">Inside any Finch IDE, open <strong>Help → Upgrade / Check for Updates</strong> or run <code>finch upgrade &lt;slug&gt;</code> from a terminal. Upgrades also run via <code>scripts/finch-upgrade.sh</code> on macOS/Linux and <code>windows-dl/upgrade.ps1</code> on Windows.</p>
+          <button class="btn btn-secondary btn-sm" type="button" data-download-slug="finch-code" data-os="win" style="align-self:flex-start">Choose Windows download</button>
+        </div>
+      </div>
+
+      <div id="upg-panel-rpi" class="upg-tab-panel upgrade-grid hidden">
+        <div class="upgrade-card">
+          <div class="upgrade-card-head">
+            <h3>Raspberry Pi 4 &amp; 5 (64-bit)</h3>
+            <span class="pill pill-accent">Lightweight ARM64 recommended</span>
+          </div>
+          <p style="color:var(--muted);font-size:0.9rem">For <strong>Raspberry Pi 4 and Raspberry Pi 5</strong>, we recommend the <strong>lightweight Linux ARM64 builds</strong> on <strong>Ubuntu (64-bit) or Raspberry Pi OS (64-bit)</strong>.</p>
+          <div class="cmd-block" data-cmd="curl -fsSL https://raw.githubusercontent.com/finch-devsoft/finch-code/main/rpi/install.sh | bash -s -- finch-pyde">curl -fsSL https://raw.githubusercontent.com/finch-devsoft/finch-code/main/rpi/install.sh | bash -s -- finch-pyde</div>
+          <p style="font-size:0.83rem;color:var(--muted)">The Pi installer uses Raspberry Pi-friendly flags (disables heavy GPU/sandbox features that cause trouble on some Pi setups) and installs to your user directory. You can also install ARM64 <code>.deb</code> packages from our APT repository on Ubuntu for Pi.</p>
+        </div>
+        <div class="upgrade-card">
+          <div class="upgrade-card-head">
+            <h3>Pick a lightweight IDE for Pi</h3>
+            <span class="pill">~1 GB RAM class</span>
+          </div>
+          <p style="color:var(--muted);font-size:0.9rem">On a Pi, specialized IDEs like <strong>Finch Pyde</strong>, <strong>Finch Script</strong>, <strong>Finch Shell</strong>, and <strong>Finch Webby</strong> are a much smoother experience than running the flagship.</p>
+          <p style="font-size:0.88rem;color:var(--text-2)">Flagship <strong>Finch Code IDE — ALL</strong> is a big app (minimum <strong>1.5 GB RAM</strong>) and is explicitly <strong>not ideal for everyone</strong> — on constrained Pi boards, stick with a focused IDE. Finch also checks total system RAM in GB at launch and warns you if memory is below 1.5 GB.</p>
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            <button class="btn btn-secondary btn-sm" type="button" data-download-slug="finch-pyde" data-os="rpi">Pyde for Pi</button>
+            <button class="btn btn-secondary btn-sm" type="button" data-download-slug="finch-script" data-os="rpi">Script for Pi</button>
+            <button class="btn btn-secondary btn-sm" type="button" data-download-slug="finch-shell" data-os="rpi">Shell for Pi</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= REQUIREMENTS ================= -->
+  <section class="section" id="requirements" style="background:var(--bg-soft);border-top:1px solid var(--border);border-bottom:1px solid var(--border)">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow">System Requirements</div>
+        <h2>Know before you install.</h2>
+        <p class="lead">Clear OS baselines, honest RAM guidance, and first-class ARM64 support — with explicit notes where Finch doesn’t run.</p>
+      </div>
+
+      <div class="sysreq-grid">
+        <div class="sys-card reveal">
+          <h3><span style="color:#a5b4fc">●</span> macOS</h3>
+          <ul>
+            <li><strong>macOS 12.0 Monterey or newer</strong> (explicit minimum)</li>
+            <li>Apple Silicon (arm64) and Intel (x64)</li>
+            <li>Formats: <code>.dmg</code>, <code>.zip</code></li>
+            <li>Homebrew casks: <code>brew install --cask</code>, upgrades via <code>brew upgrade</code></li>
+          </ul>
+        </div>
+        <div class="sys-card reveal reveal-delay-1">
+          <h3><span style="color:#38bdf8">●</span> Windows</h3>
+          <ul>
+            <li><strong>Windows 10 64-bit version 1809 (build 17763) or later</strong>, or <strong>Windows 11</strong></li>
+            <li>x64 and ARM64 architectures</li>
+            <li>Formats: NSIS <code>.exe</code> installer, <code>.zip</code> portable</li>
+            <li>PowerShell installer &amp; <code>finch upgrade</code> supported</li>
+          </ul>
+        </div>
+        <div class="sys-card reveal reveal-delay-2">
+          <h3><span style="color:#fbbf24">●</span> Linux</h3>
+          <ul>
+            <li><strong>Supported:</strong> Debian, Ubuntu, Linux Mint, Pop!_OS, Arch Linux, Manjaro, and other non-Red Hat distros (x64 &amp; arm64)</li>
+            <li>Formats: <code>.deb</code>, <code>.tar.gz</code>, <code>AppImage</code> + official APT repo</li>
+            <li class="unsupported">Unsupported: Red Hat-based distros — RHEL, Fedora, CentOS, Rocky Linux, AlmaLinux</li>
+          </ul>
+        </div>
+        <div class="sys-card reveal reveal-delay-3">
+          <h3><span style="color:#34d399">●</span> Raspberry Pi 4 / 5</h3>
+          <ul>
+            <li><strong>Raspberry Pi 4 and Raspberry Pi 5</strong> (ARM64)</li>
+            <li>Recommended: <strong>lightweight ARM64 files</strong> on <strong>Ubuntu 64-bit</strong> or <strong>Raspberry Pi OS 64-bit</strong></li>
+            <li>Prefer focused IDEs (Pyde, Script, Shell, Webby) over the big ALL app</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="device-check reveal">
+        <div style="flex:1;min-width:260px">
+          <h3 style="font-size:1.08rem;margin-bottom:6px">RAM check: is Finch Code IDE — ALL right for you?</h3>
+          <p style="font-size:0.89rem;color:var(--muted)">Inside the desktop app, Finch detects your machine’s <strong>total RAM in GB</strong> at startup and warns when it’s below <strong>1.5 GB</strong>. Finch Code IDE — ALL is a big app and explicitly <strong>not ideal for everyone</strong>. Try the estimator here (browsers often round memory for privacy — adjust the selector to your real RAM):</p>
+        </div>
+        <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap">
+          <label for="req-ram-select" style="font-size:0.86rem;color:var(--text-2)">Total RAM:</label>
+          <select id="req-ram-select" style="background:var(--surface);border:1px solid var(--border-strong);border-radius:9px;padding:9px 12px">
+            <option value="1">1 GB (or less)</option>
+            <option value="2" selected>2 GB</option>
+            <option value="4">4 GB</option>
+            <option value="8">8 GB</option>
+            <option value="16">16 GB+</option>
+          </select>
+        </div>
+        <div id="req-result" style="width:100%;padding-top:6px;font-size:0.92rem;color:var(--text-2);border-top:1px solid var(--border)"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= WORKFLOW / CLI STRIP ================= -->
+  <section class="section section-tight" id="workflow">
+    <div class="container">
+      <div class="split">
+        <div class="reveal">
+          <div class="eyebrow">Everyday Craft</div>
+          <h2>Familiar from minute one.<br><span class="grad-text">Fun to use every day.</span></h2>
+          <p class="lead" style="margin-top:16px">You shouldn’t have to relearn how to code to switch IDEs. Finch combines the muscle memory you already have with tools that keep your repositories healthy automatically.</p>
+        </div>
+        <div class="kv-grid reveal reveal-delay-1" style="margin-top:0">
+          <div class="kv-card">
+            <h4>VS Code-like UX</h4>
+            <p>Clean sidebar, tabs, Ctrl/Cmd+S to save (or commit remote files), command palette, and quick switching between files and IDEs.</p>
+          </div>
+          <div class="kv-card">
+            <h4>Built-in terminal</h4>
+            <p>Integrated terminal with interactive shell mode plus run/exec tasks so builds and tests stay beside your code.</p>
+          </div>
+          <div class="kv-card">
+            <h4><code>finch</code> CLI</h4>
+            <p><code>finch .</code> opens the current folder, <code>finch ide finch-pyde .</code> picks a specific IDE, <code>finch list</code> lists slugs, and <code>finch upgrade</code> updates.</p>
+          </div>
+          <div class="kv-card">
+            <h4>Dependabot auto-merge</h4>
+            <p>Included Dependabot auto-merge GitHub workflow configuration helps keep dependency updates flowing on supported repositories.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FAQ ================= -->
+  <section class="section" id="faq" style="background:var(--bg-soft);border-top:1px solid var(--border)">
+    <div class="container">
+      <div class="section-head center reveal">
+        <div class="eyebrow">Questions, Answered</div>
+        <h2>Frequently asked questions</h2>
+      </div>
+      <div class="faq-wrap" id="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>Why does Finch have 12 IDEs instead of just one?</span><span class="faq-plus">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner"><p>We take a JetBrains approach to coding: dedicated, language-focused IDEs for specific ecosystems plus one all-language flagship IDE, Finch Code IDE — ALL. Smaller focused IDEs (like Finch Pyde or Finch Script) stay lean and only enable full editing for their languages, while ALL supports everything. We regularly update our IDEs and make new ones.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>Is Finch Code IDE — ALL the best choice for my computer?</span><span class="faq-plus">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner"><p>Not always — it’s a big app, explicitly not ideal for everyone, especially machines with limited memory. Its minimum requirement is <strong>1.5 GB of RAM</strong> (other focused IDEs target ~1 GB), and Finch checks your total RAM in GB when it starts and shows a warning if you’re below 1.5 GB. If you mostly write one stack, a dedicated IDE like Finch Pyde or Finch Script is faster and lighter.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>Is Finch AI really free? How do I use Ollama?</span><span class="faq-plus">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner"><p>Yes. Finch AI integrates Ollama with <code>qwen2.5-coder:0.5b</code> — free for you and free for your users. You get auto syntax fix, AI chat, and coding assistance running locally. Ollama and the model are shared across all 12 IDEs in <code>~/.finch-ai</code>, so you only download once, and any existing Ollama server on <code>127.0.0.1:11434</code> is reused. You can also add your own OpenAI-compatible, Anthropic, Gemini, or OpenRouter API keys (encrypted in your OS keychain).</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>How do I upgrade on Linux and macOS?</span><span class="faq-plus">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner"><div class="faq-a-content">On Debian/Ubuntu, set up the Finch APT repository once with <code>curl -fsSL https://finch-devsoft.github.io/finch-apt/setup.sh | sudo bash</code>, then future versions arrive via <code>sudo apt update &amp;&amp; sudo apt upgrade</code> (or simply run <code>sudo apt upgrade</code>). On macOS, install via <code>brew tap finch-devsoft/finch</code> and upgrade with <code>brew upgrade</code> (or <code>brew update &amp;&amp; brew upgrade</code>). You can also use Help → Upgrade inside the IDE or the <code>finch upgrade</code> CLI.</div></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>Does Finch run on Fedora, RHEL, CentOS, Rocky, or AlmaLinux?</span><span class="faq-plus">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner"><p>No — <strong>Red Hat-based distributions are explicitly unsupported</strong> for Finch IDEs (including RHEL, Fedora, CentOS, Rocky Linux, and AlmaLinux), and the Linux installer blocks them. Use Debian, Ubuntu, Arch, or derivatives on x64/ARM64, or run your IDE workflow in Docker containers.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>What happens when two different Finch IDEs open the same folder?</span><span class="faq-plus">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner"><p>Shared folders stay synced live across Finch IDEs using filesystem watching. Each specialized IDE natively edits its supported languages; files in other languages open in <strong>view-only / read-only</strong> mode with an <strong>“Open in matching IDE”</strong> button so you can hand off to the right editor without losing your place.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>How is GitHub sign-in different from the old gh auth login launcher?</span><span class="faq-plus">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner"><p>Before, Finch’s GitHub button simply launched <code>gh auth login</code> in a terminal so local git could authenticate — it did not browse or edit repositories inside the app. Now Finch includes real OAuth Device Flow (plus browser and Personal Access Token options) and full GitHub API integration: browse orgs, repos, branches, and nested trees, edit remote files, commit with Ctrl/Cmd+S via the Contents API, create branches, and clone with token-authenticated headers.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>Can I run Finch IDEs on a Raspberry Pi?</span><span class="faq-plus">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner"><p>Yes, on <strong>Raspberry Pi 4 and Raspberry Pi 5</strong>. We recommend the <strong>lightweight Linux ARM64 builds</strong> on <strong>Ubuntu (64-bit) or Raspberry Pi OS (64-bit)</strong>. Use our Pi installer (<code>rpi/install.sh</code>) for Pi-friendly defaults, and choose a focused IDE (like Finch Pyde or Finch Shell) rather than the heavier flagship on memory-constrained boards.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>How do Docker, docker.sh, and the Docker IDE fit together?</span><span class="faq-plus">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner"><p>You can use Docker <em>with</em> the IDEs through the built-in Docker panel and helper commands, or run Finch IDE project environments <em>inside</em> Docker containers with live shared folders. The <code>docker.sh</code> script (<code>curl -fsSL https://finchcode.surge.sh/docker.sh | bash</code>) sets up Docker and the <code>finch-docker</code> helper on any platform, and the dedicated <strong>Finch Docker Support IDE</strong> gives container-heavy workflows their own home.</p></div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false"><span>When does Finch People launch?</span><span class="faq-plus">+</span></button>
+          <div class="faq-a"><div class="faq-a-inner"><p><strong>Finch People — Coming January.</strong> It’s our upcoming new tool to keep track of your developers, who you hired, who you didn’t, and a bunch more. See the <a href="/finch-people.html" style="color:var(--accent)">Finch People page</a> and interactive preview, and add the January reminder to your calendar.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FINAL CTA ================= -->
+  <section class="section section-tight">
+    <div class="container">
+      <div class="cta-banner reveal">
+        <span class="pill pill-accent" style="margin-bottom:18px">12 IDEs · Free Local AI · Docker · GitHub OAuth</span>
+        <h2>Pick your language.<br>We’ll bring the IDE.</h2>
+        <p>Download a focused Finch IDE for your stack or go all-in with Finch Code IDE — ALL. And mark your calendar: Finch People arrives in January.</p>
+        <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+          <button class="btn btn-primary" type="button" data-open-download-center>Open Download Center</button>
+          <a class="btn btn-ghost" href="/finch-people.html">Preview Finch People</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <div class="footer-brand">
-        <div class="footer-brand-mark">
-          <img src="/assets/logo-mark-square.png" alt="Finch Code" width="32" height="32">
-          <span class="brand-name">Finch <span class="brand-accent">Code</span></span>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col footer-about">
+          <a class="brand" href="/" style="margin-right:0">
+            <img src="/assets/finch-emblem-64.png" alt="Finch logo" width="36" height="36">
+            <span><span class="brand-word">Finch</span><span class="brand-sub">Developer Software</span></span>
+          </a>
+          <p>The central hub for everything Finch — 11 specialized IDEs, flagship Finch Code IDE — ALL, free local AI, Docker workflows, GitHub editing, and what’s next.</p>
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            <span class="pill pill-accent">v1.1.0 IDE Family</span>
+            <span class="pill">macOS · Windows · Linux · Pi</span>
+          </div>
         </div>
-        <p class="footer-tagline">A fast, AI-native IDE by Finch Developer Software.</p>
-        <p class="footer-copy">&copy; 2026 Finch Developer Software. All rights reserved.</p>
-      </div>
-      <div class="footer-cols">
         <div class="footer-col">
-          <h4>Product</h4>
-          <a href="#features">Features</a>
-          <a href="#languages">Languages</a>
-          <a href="#download">Download</a>
-          <a href="https://github.com/finch-devsoft/finch-code/releases" target="_blank" rel="noopener">Releases</a>
+          <h4>IDE Family</h4>
+          <ul>
+            <li><a href="/#ide-finch-code">Finch Code IDE — ALL</a></li>
+            <li><a href="/#ide-finch-script">Finch Script</a></li>
+            <li><a href="/#ide-finch-pyde">Finch Pyde</a></li>
+            <li><a href="/#ide-finch-rustygo">Finch Rustygo</a></li>
+            <li><a href="/#ide-finch-cmonster">Finch CMonster</a></li>
+            <li><a href="/#ide-finch-cup-of-java">Finch Cup of Java</a></li>
+            <li><a href="/#family">View all 12 IDEs →</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>More IDEs</h4>
+          <ul>
+            <li><a href="/#ide-finch-database">Finch Database</a></li>
+            <li><a href="/#ide-finch-webby">Finch Webby</a></li>
+            <li><a href="/#ide-finch-shell">Finch Shell</a></li>
+            <li><a href="/#ide-finch-docker">Finch Docker Support IDE</a></li>
+            <li><a href="/#ide-finch-php">Finch PHP IDE</a></li>
+            <li><a href="/#ide-finch-etcetera">Finch Etcetera</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Products &amp; Tools</h4>
+          <ul>
+            <li><a href="/finch-people.html">Finch People <span class="pill pill-people" style="font-size:0.62rem;padding:1px 7px">Jan</span></a></li>
+            <li><a href="/#ai">Finch AI</a></li>
+            <li><a href="/#docker">Docker &amp; docker.sh</a></li>
+            <li><a href="/#github">GitHub OAuth Editing</a></li>
+            <li><a href="/#sync">Cross-IDE Folders</a></li>
+            <li><button type="button" class="btn-link" style="font-size:0.89rem;padding:0" data-open-download-center>Download Center</button></li>
+          </ul>
         </div>
         <div class="footer-col">
           <h4>Resources</h4>
-          <a href="https://github.com/finch-devsoft/finch-code" target="_blank" rel="noopener">GitHub</a>
-          <a href="https://github.com/finch-devsoft/finch-code/blob/main/README.md" target="_blank" rel="noopener">Documentation</a>
-          <a href="https://github.com/finch-devsoft/finch-code/issues" target="_blank" rel="noopener">Report an issue</a>
-          <a href="https://github.com/finch-devsoft/finch-code/blob/main/SECURITY.md" target="_blank" rel="noopener">Security</a>
+          <ul>
+            <li><a href="/#upgrades">Install &amp; Upgrades</a></li>
+            <li><a href="/#requirements">System Requirements</a></li>
+            <li><a href="https://finch-devsoft.github.io/finch-apt/" target="_blank" rel="noopener">Finch APT Repository</a></li>
+            <li><a href="https://github.com/finch-devsoft/homebrew-finch" target="_blank" rel="noopener">Homebrew Tap</a></li>
+            <li><a href="https://github.com/finch-devsoft/finch-code/releases" target="_blank" rel="noopener">Releases &amp; Notes</a></li>
+            <li><a href="/brandkits/finch-code-brandkit.zip" download>Brand Kit (.zip)</a></li>
+            <li><a href="https://github.com/finch-devsoft/finch-code/issues" target="_blank" rel="noopener">Report an Issue</a></li>
+          </ul>
         </div>
-        <div class="footer-col">
-          <h4>Legal</h4>
-          <a href="https://github.com/finch-devsoft/finch-code/blob/main/LICENSE.md" target="_blank" rel="noopener">License (FCL)</a>
-          <a href="https://github.com/finch-devsoft/finch-code/blob/main/CODE_OF_CONDUCT.md" target="_blank" rel="noopener">Code of Conduct</a>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year">2026</span> Finch Developer Software. Regular updates. New IDEs on the way.</span>
+        <div class="footer-social">
+          <a class="icon-btn" href="https://github.com/finch-devsoft/finch-code" target="_blank" rel="noopener" aria-label="finch-code on GitHub"><svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.7 1.25 3.35.96.1-.75.4-1.25.72-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.81 1.18 1.84 1.18 3.09 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg></a>
+          <button class="icon-btn" type="button" data-toggle-theme aria-label="Toggle color theme"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
         </div>
       </div>
     </div>
-    <div class="container footer-bottom">
-      <span>Made with care for developers everywhere.</span>
-      <span class="footer-social">
-        <a href="https://github.com/finch-devsoft" target="_blank" rel="noopener" aria-label="Finch on GitHub">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.17 6.839 9.49.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.604-3.369-1.34-3.369-1.34-.454-1.156-1.11-1.464-1.11-1.464-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.087 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0112 6.836c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.203 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.167 22 16.418 22 12c0-5.523-4.477-10-10-10z"/></svg>
-        </a>
-      </span>
-    </div>
   </footer>
 
+  <div class="modal-backdrop" id="download-modal" role="dialog" aria-modal="true" aria-labelledby="dl-modal-title">
+    <div class="modal">
+      <div class="modal-head">
+        <h3 id="dl-modal-title">Download Finch</h3>
+        <button class="icon-btn" type="button" data-close-modal aria-label="Close download dialog"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      </div>
+      <div class="modal-body" id="dl-modal-body"></div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="palette-modal" role="dialog" aria-modal="true" aria-label="Quick search">
+    <div class="modal palette-modal">
+      <div class="palette-input-row">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="palette-input" type="text" placeholder="Search IDEs, languages, downloads, Finch People…" autocomplete="off" spellcheck="false" aria-label="Search Finch">
+        <span class="kbd">esc</span>
+      </div>
+      <div class="palette-results" id="palette-results"></div>
+      <div class="palette-foot">
+        <span><span class="kbd">↑</span> <span class="kbd">↓</span> navigate</span>
+        <span><span class="kbd">↵</span> open</span>
+        <span><span class="kbd">esc</span> close</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-wrap" id="toast-wrap" aria-live="polite"></div>
+  <script src="/assets/products-data.js"></script>
   <script src="/app.js"></script>
 </body>
 </html>
